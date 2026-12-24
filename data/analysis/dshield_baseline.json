@@ -1,68 +1,68 @@
 {
-  "generated_at": "2026-12-24T01:22:19.885038+00:00",
-  "usable_collections": 283,
+  "generated_at": "2026-12-24T08:43:28.589188+00:00",
+  "usable_collections": 284,
   "baseline_maturity": "minimum_7_day_baseline",
   "note": "Presence frequency is a baseline feature, not a maliciousness or attribution score.",
   "top_port_presence": [
     {
-      "value": "22",
-      "collections_present": 283,
+      "value": "8080",
+      "collections_present": 284,
       "presence_ratio": 1.0
     },
     {
       "value": "443",
-      "collections_present": 283,
+      "collections_present": 284,
+      "presence_ratio": 1.0
+    },
+    {
+      "value": "22",
+      "collections_present": 284,
       "presence_ratio": 1.0
     },
     {
       "value": "23",
-      "collections_present": 283,
-      "presence_ratio": 1.0
-    },
-    {
-      "value": "8080",
-      "collections_present": 283,
+      "collections_present": 284,
       "presence_ratio": 1.0
     },
     {
       "value": "80",
-      "collections_present": 280,
+      "collections_present": 281,
       "presence_ratio": 0.989
     },
     {
       "value": "2222",
-      "collections_present": 279,
+      "collections_present": 280,
       "presence_ratio": 0.986
     },
     {
       "value": "8000",
-      "collections_present": 261,
-      "presence_ratio": 0.922
+      "collections_present": 262,
+      "presence_ratio": 0.923
     },
     {
       "value": "16767",
       "collections_present": 196,
-      "presence_ratio": 0.693
+      "presence_ratio": 0.69
     },
     {
       "value": "9000",
-      "collections_present": 144,
-      "presence_ratio": 0.509
+      "collections_present": 145,
+      "presence_ratio": 0.511
     },
     {
       "value": "445",
-      "collections_present": 107,
-      "presence_ratio": 0.378
+      "collections_present": 108,
+      "presence_ratio": 0.38
     },
     {
       "value": "7547",
       "collections_present": 87,
-      "presence_ratio": 0.307
+      "presence_ratio": 0.306
     },
     {
       "value": "51413",
       "collections_present": 64,
-      "presence_ratio": 0.226
+      "presence_ratio": 0.225
     },
     {
       "value": "7680",
@@ -72,7 +72,7 @@
     {
       "value": "853",
       "collections_present": 43,
-      "presence_ratio": 0.152
+      "presence_ratio": 0.151
     },
     {
       "value": "54321",
@@ -87,12 +87,12 @@
     {
       "value": "6881",
       "collections_present": 22,
-      "presence_ratio": 0.078
+      "presence_ratio": 0.077
     },
     {
       "value": "123",
       "collections_present": 22,
-      "presence_ratio": 0.078
+      "presence_ratio": 0.077
     },
     {
       "value": "5555",
@@ -107,206 +107,206 @@
   ],
   "top_ip_presence": [
     {
-      "value": "207.180.192.205",
-      "collections_present": 283,
-      "presence_ratio": 1.0
-    },
-    {
-      "value": "79.124.62.126",
-      "collections_present": 283,
+      "value": "173.249.33.72",
+      "collections_present": 284,
       "presence_ratio": 1.0
     },
     {
       "value": "79.124.62.134",
-      "collections_present": 283,
-      "presence_ratio": 1.0
-    },
-    {
-      "value": "79.124.62.230",
-      "collections_present": 283,
-      "presence_ratio": 1.0
-    },
-    {
-      "value": "5.189.160.21",
-      "collections_present": 283,
-      "presence_ratio": 1.0
-    },
-    {
-      "value": "173.249.33.72",
-      "collections_present": 283,
-      "presence_ratio": 1.0
-    },
-    {
-      "value": "193.46.255.51",
-      "collections_present": 283,
+      "collections_present": 284,
       "presence_ratio": 1.0
     },
     {
       "value": "207.180.192.206",
-      "collections_present": 283,
+      "collections_present": 284,
+      "presence_ratio": 1.0
+    },
+    {
+      "value": "79.124.62.126",
+      "collections_present": 284,
+      "presence_ratio": 1.0
+    },
+    {
+      "value": "207.180.192.205",
+      "collections_present": 284,
+      "presence_ratio": 1.0
+    },
+    {
+      "value": "193.46.255.51",
+      "collections_present": 284,
+      "presence_ratio": 1.0
+    },
+    {
+      "value": "79.124.62.230",
+      "collections_present": 284,
+      "presence_ratio": 1.0
+    },
+    {
+      "value": "5.189.160.21",
+      "collections_present": 284,
       "presence_ratio": 1.0
     },
     {
       "value": "173.249.4.73",
-      "collections_present": 276,
+      "collections_present": 277,
       "presence_ratio": 0.975
     },
     {
       "value": "23.94.68.19",
-      "collections_present": 275,
+      "collections_present": 276,
       "presence_ratio": 0.972
     },
     {
       "value": "89.248.163.200",
-      "collections_present": 245,
+      "collections_present": 246,
       "presence_ratio": 0.866
     },
     {
       "value": "62.167.236.39",
       "collections_present": 215,
-      "presence_ratio": 0.76
+      "presence_ratio": 0.757
     },
     {
       "value": "204.76.203.212",
-      "collections_present": 199,
-      "presence_ratio": 0.703
+      "collections_present": 200,
+      "presence_ratio": 0.704
     },
     {
       "value": "194.180.49.218",
       "collections_present": 167,
-      "presence_ratio": 0.59
+      "presence_ratio": 0.588
     },
     {
       "value": "176.65.148.243",
       "collections_present": 114,
-      "presence_ratio": 0.403
+      "presence_ratio": 0.401
     },
     {
       "value": "177.129.99.94",
       "collections_present": 100,
-      "presence_ratio": 0.353
-    },
-    {
-      "value": "3.131.209.36",
-      "collections_present": 92,
-      "presence_ratio": 0.325
+      "presence_ratio": 0.352
     },
     {
       "value": "204.236.133.68",
       "collections_present": 92,
-      "presence_ratio": 0.325
+      "presence_ratio": 0.324
+    },
+    {
+      "value": "3.131.209.36",
+      "collections_present": 92,
+      "presence_ratio": 0.324
+    },
+    {
+      "value": "204.76.203.233",
+      "collections_present": 65,
+      "presence_ratio": 0.229
     },
     {
       "value": "194.180.49.217",
       "collections_present": 65,
-      "presence_ratio": 0.23
-    },
-    {
-      "value": "204.76.203.233",
-      "collections_present": 64,
-      "presence_ratio": 0.226
+      "presence_ratio": 0.229
     }
   ],
   "top_network_presence": [
     {
       "value": "193.163.125.0/24",
       "collections_present": 245,
-      "presence_ratio": 0.866
+      "presence_ratio": 0.863
     },
     {
       "value": "66.132.172.0/24",
-      "collections_present": 238,
-      "presence_ratio": 0.841
+      "collections_present": 239,
+      "presence_ratio": 0.842
     },
     {
       "value": "64.62.197.0/24",
-      "collections_present": 235,
-      "presence_ratio": 0.83
+      "collections_present": 236,
+      "presence_ratio": 0.831
     },
     {
       "value": "66.132.186.0/24",
-      "collections_present": 211,
+      "collections_present": 212,
       "presence_ratio": 0.746
     },
     {
       "value": "65.49.1.0/24",
-      "collections_present": 205,
-      "presence_ratio": 0.724
+      "collections_present": 206,
+      "presence_ratio": 0.725
     },
     {
       "value": "198.235.24.0/24",
-      "collections_present": 200,
-      "presence_ratio": 0.707
+      "collections_present": 201,
+      "presence_ratio": 0.708
     },
     {
       "value": "205.210.31.0/24",
       "collections_present": 197,
-      "presence_ratio": 0.696
+      "presence_ratio": 0.694
     },
     {
       "value": "69.5.169.0/24",
-      "collections_present": 192,
-      "presence_ratio": 0.678
+      "collections_present": 193,
+      "presence_ratio": 0.68
     },
     {
       "value": "66.132.195.0/24",
-      "collections_present": 186,
-      "presence_ratio": 0.657
+      "collections_present": 187,
+      "presence_ratio": 0.658
     },
     {
       "value": "147.185.132.0/24",
       "collections_present": 185,
-      "presence_ratio": 0.654
+      "presence_ratio": 0.651
     },
     {
       "value": "45.198.224.0/24",
       "collections_present": 167,
-      "presence_ratio": 0.59
+      "presence_ratio": 0.588
     },
     {
       "value": "77.239.124.0/24",
       "collections_present": 154,
-      "presence_ratio": 0.544
+      "presence_ratio": 0.542
     },
     {
       "value": "45.148.10.0/24",
       "collections_present": 128,
-      "presence_ratio": 0.452
+      "presence_ratio": 0.451
     },
     {
       "value": "185.242.226.0/24",
       "collections_present": 123,
-      "presence_ratio": 0.435
-    },
-    {
-      "value": "216.180.246.0/24",
-      "collections_present": 117,
-      "presence_ratio": 0.413
+      "presence_ratio": 0.433
     },
     {
       "value": "172.110.223.0/24",
       "collections_present": 117,
-      "presence_ratio": 0.413
+      "presence_ratio": 0.412
+    },
+    {
+      "value": "216.180.246.0/24",
+      "collections_present": 117,
+      "presence_ratio": 0.412
     },
     {
       "value": "195.184.76.0/24",
-      "collections_present": 113,
-      "presence_ratio": 0.399
+      "collections_present": 114,
+      "presence_ratio": 0.401
     },
     {
       "value": "85.217.149.0/24",
-      "collections_present": 111,
-      "presence_ratio": 0.392
+      "collections_present": 112,
+      "presence_ratio": 0.394
     },
     {
       "value": "199.165.159.0/24",
-      "collections_present": 110,
-      "presence_ratio": 0.389
+      "collections_present": 111,
+      "presence_ratio": 0.391
     },
     {
       "value": "151.243.11.0/24",
-      "collections_present": 108,
-      "presence_ratio": 0.382
+      "collections_present": 109,
+      "presence_ratio": 0.384
     }
   ]
 }
