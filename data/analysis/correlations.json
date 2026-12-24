@@ -1,10 +1,10 @@
 {
-  "generated_at": "2026-12-23T16:29:42.271066+00:00",
+  "generated_at": "2026-12-24T01:22:19.922079+00:00",
   "engine_version": "0.1",
   "status": "ok",
   "connectivity": {
     "available": false,
-    "source_file": "2026-12-23_16-29-42.json",
+    "source_file": "2026-12-24_01-22-19.json",
     "source_status": "unavailable",
     "regional_events": []
   },
