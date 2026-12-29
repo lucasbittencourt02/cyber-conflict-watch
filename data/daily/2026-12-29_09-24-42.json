@@ -1,0 +1,582 @@
+{
+  "project": "Cyber Conflict Watch",
+  "version": "0.3.0",
+  "collected_at": "2026-12-29T09:24:42.008072+00:00",
+  "collection_health": {
+    "state": "healthy",
+    "successful_checks": 4,
+    "total_checks": 4,
+    "checks": {
+      "dshield_top_ports": true,
+      "dshield_top_ips": true,
+      "dshield_top_networks": true,
+      "gdelt_available": true
+    },
+    "gdelt_fresh": true
+  },
+  "methodology_notice": "Observed infrastructure, news reports and network telemetry do not by themselves establish attribution to a state, group or individual.",
+  "sources": {
+    "dshield": {
+      "top_ports": {
+        "status": "ok",
+        "http_status": 200,
+        "data": "80\twww\tWorld Wide Web HTTP\n2222\tssh\talternative ssh (Cowrie)\n22\tssh\tSSH Remote Login Protocol\n443\thttps\tHTTP protocol over TLS SSL\n23\ttelnet\tTelnet\n8080\thttp-alt\tHTTP Alternate (see port 80)\n7680\tpub\tPando\n8443\tpcsync-ssl\tPCSync SSL\n7547\tTR069\tRouter Remote Admin\n8000\tirdmi\tiRDMI\n"
+      },
+      "top_ips": {
+        "status": "ok",
+        "http_status": 200,
+        "data": "23.94.68.19\t23-94-68-19-host.colocrossing.com.\n79.124.62.230\thosting-by.4cloud.mobi.\n204.76.203.212\thosted-by.pfcloud.io.\n79.124.62.134\thosting-by.4cloud.mobi.\n207.180.192.205\tm11005.contaboserver.net.\n79.124.62.126\thosting-by.4cloud.mobi.\n207.180.192.206\tm11006.contaboserver.net.\n5.189.160.21\tm4321.contaboserver.net.\n204.76.203.233\thosted-by.pfcloud.io.\n"
+      },
+      "top_networks": {
+        "status": "ok",
+        "http_status": 200,
+        "data": "#\n#   DShield.org Recommended Block List \n#    (c) $year DShield.org\n#   some rights reserved. Details http://creativecommons.org/licenses/by-nc-sa/2.5/\n#   use on your own risk. No warranties implied.\n#   primary URL: https://feeds.dshield.org/block.txt\n#     PGP Sign.: https://feeds.dshield.org/block.txt.asc\n#\n#   comments: systems@isc.sans.edu\n#    updated: 2026-12-29T09:00:51.196214\n#   \n#    This list summarizes the top 20 attacking class C (/24) subnets\n#   over the last three days. The number of 'attacks' indicates the \n#   number of targets reporting scans from this subnet.\n#\n#\n#    Columns (tab delimited):\n#\n#    (1) start of netblock  \n#    (2) end of netblock\n#    (3) subnet (/24 for class C)\n#    (4) number of targets scanned\n#    (5) name of Network \n#    (6) Country\n#    (7) contact email address\n#\n#    If a range is assigned to multiple users, the first one is listed. \n#     \n193.47.62.0\t193.47.62.255\t24\t357\tASN-QUADRANET-GLOBAL\tUS\tsupport@quadranet.com\n216.180.246.0\t216.180.246.255\t24\t352\tNTHL\tUS\tabuse@networktransit.net\n66.132.172.0\t66.132.172.255\t24\t349\t-\t-\t-\n198.235.24.0\t198.235.24.255\t24\t348\tGOOGLE-CLOUD-PLATFORM\tUS\tNone\n205.210.31.0\t205.210.31.255\t24\t348\tGOOGLE-CLOUD-PLATFORM\tUS\tNone\n66.132.195.0\t66.132.195.255\t24\t346\t-\t-\t-\n66.240.223.0\t66.240.223.255\t24\t346\tCARINET\tUS\tcomplaints@cari.net\n85.217.140.0\t85.217.140.255\t24\t341\tNETERRA-AS\tBG\tabuse@neterra.net\n147.185.132.0\t147.185.132.255\t24\t338\tGOOGLE-CLOUD-PLATFORM\tUS\tNone\n151.243.11.0\t151.243.11.255\t24\t333\tRASANA\tIR\tabuse@rasana.net\n104.234.112.0\t104.234.112.255\t24\t329\tZEN-ECN\tUS\tabuse@zenlayer.com\n65.49.1.0\t65.49.1.255\t24\t328\tHURRICANE\tUS\tabuse@he.net\n45.148.10.0\t45.148.10.255\t24\t326\tPPTECHNOLOGY\tGB\tabuse@vegatele.com\n45.156.128.0\t45.156.128.255\t24\t326\tAS-BITSIGHT\tPT\t>>UNKNOWN<<\n185.242.226.0\t185.242.226.255\t24\t326\tAS49870-BV\tNL\tabuse@westcall.ru\n64.62.197.0\t64.62.197.255\t24\t325\tHURRICANE\tUS\tabuse@he.net\n66.132.159.0\t66.132.159.255\t24\t325\t-\t-\t-\n85.155.15.0\t85.155.15.255\t24\t325\tONO-AS Cableuropa - ONO\tES\tabuse@corp.vodafone.es\n199.165.159.0\t199.165.159.255\t24\t324\t-\t-\t-\n66.132.186.0\t66.132.186.255\t24\t323\t-\t-\t-\n"
+      }
+    },
+    "gdelt": {
+      "status": "ok",
+      "fresh": true,
+      "http_status": 200,
+      "article_count": 50,
+      "articles": [
+        {
+          "url": "https://www.fnnews.com/news/202612290401470551",
+          "url_mobile": "",
+          "title": "  말 몇 마디에  아마존 AI도 뚫렸다 … 해킹 , 봇물 터지나",
+          "seendate": "20261228T224500Z",
+          "socialimage": "https://image.fnnews.com/resource/media/image/2026/09/29/202609290647299435_e.jpg",
+          "domain": "fnnews.com",
+          "language": "Korean",
+          "sourcecountry": "South Korea"
+        },
+        {
+          "url": "https://developingtelecoms.com/telecom-business/telecom-investment-mergers/21345-bank-of-palestine-takes-28-stake-in-ooredoo-palestine.html",
+          "url_mobile": "",
+          "title": "Bank of Palestine takes 28 % stake in Ooredoo Palestine",
+          "seendate": "20261229T041500Z",
+          "socialimage": "https://developingtelecoms.com/images/stories/Places/Palestine-Ramallah-600.jpg",
+          "domain": "developingtelecoms.com",
+          "language": "English",
+          "sourcecountry": "India"
+        },
+        {
+          "url": "https://www.srugim.co.il/101020301-%D7%91%D7%9C%D7%99%D7%A5-%D7%9E%D7%93%D7%99%D7%A0%D7%99-%D7%90%D7%99%D7%96%D7%A0%D7%A7%D7%95%D7%98-%D7%A6%D7%A4%D7%95%D7%99-%D7%9C%D7%91%D7%A7%D7%A8-%D7%91%D7%90%D7%9E%D7%99%D7%A8%D7%95%D7%99%D7%95%D7%AA",
+          "url_mobile": "",
+          "title": "בליץ מדיני : איזנקוט צפוי לבקר באמירויות",
+          "seendate": "20261229T054500Z",
+          "socialimage": "https://images.srugim.co.il/cdn-cgi/image/format=jpeg,fit=cover,width=1200,height=675,quality=85/2026/12/23/a768bca0-feb9-11f1-8a28-736ba5a0b4b4__h1686_w2048.jpg",
+          "domain": "srugim.co.il",
+          "language": "Hebrew",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.srugim.co.il/101020307-%D7%94%D7%A9%D7%99%D7%A8%D7%95%D7%AA-%D7%94%D7%9E%D7%98%D7%90%D7%95%D7%A8%D7%9C%D7%95%D7%92%D7%99-%D7%91%D7%A2%D7%93%D7%9B%D7%95%D7%9F-%D7%A7%D7%A8%D7%99%D7%98%D7%99",
+          "url_mobile": "",
+          "title": "השירות המטאורולוגי בעדכון קריטי",
+          "seendate": "20261229T083000Z",
+          "socialimage": "https://images.srugim.co.il/cdn-cgi/image/format=jpeg,fit=cover,width=1200,height=675,quality=85/2026/12/29/d2ba2160-034f-11f2-bc55-e937ee0d7791__h756_w1344.jpeg",
+          "domain": "srugim.co.il",
+          "language": "Hebrew",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://alquds.com/ar/posts/533875-eisenkot-prepares-uae-visit-iran-gaza",
+          "url_mobile": "",
+          "title": "آيزنكوت يستعد لزيارة الإمارات وسط ملفات إيران وغزة والأردن",
+          "seendate": "20261229T090000Z",
+          "socialimage": "https://cdn.alquds.com/uploads/8f38c23d86c51fb57db2f85c4d22b312.jpg",
+          "domain": "alquds.com",
+          "language": "Arabic",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "http://www.shikoku-np.co.jp/national/political/20261228000565",
+          "url_mobile": "",
+          "title": "中東情勢安定化へ協議継続 ／ 日本イスラエル首脳電話会談 | 全国ニュース",
+          "seendate": "20261228T123000Z",
+          "socialimage": "http://www.shikoku-np.co.jp/img_news.aspx?id=20261228000565&no=1",
+          "domain": "shikoku-np.co.jp",
+          "language": "Japanese",
+          "sourcecountry": "Japan"
+        },
+        {
+          "url": "https://www.jpost.com:443/defense-and-tech/article-919602",
+          "url_mobile": "",
+          "title": "IDF launches autonomous warfare directorate , eyes one million attack drones",
+          "seendate": "20261228T190000Z",
+          "socialimage": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752711",
+          "domain": "jpost.com",
+          "language": "English",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.kikar.co.il/israel-news/phishing-email-impersonates-israel-police",
+          "url_mobile": "",
+          "title": "גל מיילים מתחזים למשטרת ישראל : מערך הסייבר מזהיר הציבור",
+          "seendate": "20261228T203000Z",
+          "socialimage": "https://i.kikar.co.il/2025/11/18/0faaf0b0-c489-11f0-9d8d-59e0a4a82df6__h1080_w1080.jpeg?&quality=80&format=jpeg&aspect_ratio=1200%3A630",
+          "domain": "kikar.co.il",
+          "language": "Hebrew",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://arabic.euronews.com/2026/12/28/rafael-anduril-loyal-wingman-ai-drones-us-israel",
+          "url_mobile": "",
+          "title": "شراكة في سلاح الجو الأميركي .. مؤسسة إسرائيلية تقترب من برنامج الطائرات القتالية ذاتية التشغيل",
+          "seendate": "20261228T133000Z",
+          "socialimage": "https://images.euronews.com/articles/stories/10/05/04/66/1200x675_cmsv2_feed0c14-06dc-5f07-bc2a-da034fd9008c-10050466.jpg",
+          "domain": "arabic.euronews.com",
+          "language": "Arabic",
+          "sourcecountry": "United States"
+        },
+        {
+          "url": "https://www.israelnationalnews.com/news/439797",
+          "url_mobile": "",
+          "title": "Major media outlets ignore foiled  complex  West Bank terror plot",
+          "seendate": "20261228T170000Z",
+          "socialimage": "https://2.a7.org/files/pictures/000/1220856.jpg",
+          "domain": "israelnationalnews.com",
+          "language": "English",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.mako.co.il/nexter-news/Article-ef38b5fb67cb2a1033.htm",
+          "url_mobile": "",
+          "title": "  ארגון ממוצע בישראל נתקף 2 , 500 פעמים בשבוע , זה גן עדן לתוקפים  ",
+          "seendate": "20261228T131500Z",
+          "socialimage": "https://img.mako.co.il/2023/08/01/GettyImages-1300804870_re_autoOrient_w.jpg",
+          "domain": "mako.co.il",
+          "language": "Hebrew",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.haberler.com/dunya/israil-basbakani-eisenkot-takaichi-ile-guvenlik-is-20569533-haberi/",
+          "url_mobile": "https://www.haberler.com/amp/israil-basbakani-eisenkot-takaichi-ile-guvenlik-is-20569533-haberi/",
+          "title": "İsrail Başbakanı Eisenkot , Takaichi ile güvenlik iş birliğini derinleştirmek istedi",
+          "seendate": "20261228T140000Z",
+          "socialimage": "https://foto.haberler.com/haber/2026/12/28/israil-basbakani-eisenkot-takaichi-ile-guvenl-20569533_amp.jpg",
+          "domain": "haberler.com",
+          "language": "Turkish",
+          "sourcecountry": "Turkey"
+        },
+        {
+          "url": "https://www.newsru.co.il/israel/28dec2026/cyber506.html",
+          "url_mobile": "https://www.newsru.co.il/israel/28dec2026/cyber506.html/amp/",
+          "title": "Осторожно , мошенники : израильтяне получают поддельные письма от имени полиции",
+          "seendate": "20261228T140000Z",
+          "socialimage": "https://images.newsru.co.il/l/240/8/2400858.jpg?cb=1798462626",
+          "domain": "newsru.co.il",
+          "language": "Russian",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.insidermonkey.com/insider-trading/company/elbit+systems+ltd/1027664/",
+          "url_mobile": "",
+          "title": "Elbit Systems Ltd ( ESLT ) - Insider Monkey",
+          "seendate": "20261229T011500Z",
+          "socialimage": "",
+          "domain": "insidermonkey.com",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "url": "https://www.jpost.com:443/author/esti-peshin",
+          "url_mobile": "",
+          "title": "ESTI PESHIN | The Jerusalem Post",
+          "seendate": "20261228T150000Z",
+          "socialimage": "",
+          "domain": "jpost.com",
+          "language": "English",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001569216",
+          "url_mobile": "",
+          "title": "דרמה בפרשת בזק - yes : ביהמ  ש זיכה את אלוביץ  בשני אישומים מתוך שלושה",
+          "seendate": "20261228T110000Z",
+          "socialimage": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1613311030/old/1148165.jpg",
+          "domain": "globes.co.il",
+          "language": "Hebrew",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.ynet.co.il/economy/article/bkigyqkz7l",
+          "url_mobile": "",
+          "title": "אחרי ההודעה על התפטרות הנגיד : בורסת תל אביב נפתחה בירידות משמעותיות",
+          "seendate": "20261228T100000Z",
+          "socialimage": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2022/01/24/H18dRX36F/H18dRX36F_0_0_1000_562_0_large.jpg",
+          "domain": "ynet.co.il",
+          "language": "Hebrew",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.haaretz.co.il/tmr/law/2026-12-28/ty-article/000001a2-bb67-dba8-a5f6-bfff3d1f0000",
+          "url_mobile": "",
+          "title": "דרמה בפרשת בזק ־ yes : השופטת זיכתה את אלוביץ  משני אישומים מתוך שלושה",
+          "seendate": "20261228T111500Z",
+          "socialimage": "https://img.haarets.co.il/bs/000001a2-bb67-dba8-a5f6-bfff3d1f0000/26/bb/f01ac7c14707b241ca6de44b7c28/602863.jpg?precrop=2400,1395,x0,y208&cmsprod",
+          "domain": "haaretz.co.il",
+          "language": "Hebrew",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.ynet.co.il/news/article/s1qe20xmqg",
+          "url_mobile": "",
+          "title": "  ניו יורק טיימס : חיזבאללה גייס בסוריה את מומחי הנשק הכימי של משטר אסד",
+          "seendate": "20261229T081500Z",
+          "socialimage": "https://www.ynet.co.il/images/big_defual_image_1024_new.png",
+          "domain": "ynet.co.il",
+          "language": "Hebrew",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.news1.co.il/Archive/001-D-528383-00.html",
+          "url_mobile": "https://m.news1.co.il/Archive/001-D-528383-00.html",
+          "title": "News1 | אלוביץ  זוכה משני אישומים בתיק בזק - ישיב לאשמת ההדלפה",
+          "seendate": "20261228T153000Z",
+          "socialimage": "https://media.news1.co.il/Thumbs/225/NEWSY20c2f1dc8589f043868b380612e08081da.jpg",
+          "domain": "news1.co.il",
+          "language": "Hebrew",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://alquds.com/ar/posts/533842",
+          "url_mobile": "",
+          "title": "لا تتركوا الفضاء الفلسطيني مكشوفاً : « نبض » بداية الطريق والمنافسة ضرورة",
+          "seendate": "20261229T090000Z",
+          "socialimage": "https://cdn.alquds.com/uploads/ec1935fdc081b061dc85bf259a0bd62e.jpg",
+          "domain": "alquds.com",
+          "language": "Arabic",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.ynet.co.il/news/article/hyfszn1g7e",
+          "url_mobile": "",
+          "title": "החלטה דרמטית בפרשת בזק - יס : אלוביץ  זוכה משניים מהאישומים נגדו",
+          "seendate": "20261228T104500Z",
+          "socialimage": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2024/09/15/r1aYs4E6R/r1aYs4E6R_129_39_976_550_0_large.jpg",
+          "domain": "ynet.co.il",
+          "language": "Hebrew",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.afrique-asie.fr/pourquoi-un-allie-modele-nest-pas-ce-dont-lamerique-a-besoin/",
+          "url_mobile": "",
+          "title": "Pourquoi un « allié modèle » nest pas ce dont lAmérique a besoin",
+          "seendate": "20261228T191500Z",
+          "socialimage": "https://www.afrique-asie.fr/wp-content/uploads/2026/12/Pourquoi-un-allie-modele-.jpg.avif",
+          "domain": "afrique-asie.fr",
+          "language": "French",
+          "sourcecountry": "France"
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001569323",
+          "url_mobile": "",
+          "title": "שתי פרשות שנולדו מאותה חקירה ומסר אחד לפרקליטות",
+          "seendate": "20261229T061500Z",
+          "socialimage": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1623832448/direct/EIZ_0331_e4w8iw.jpg",
+          "domain": "globes.co.il",
+          "language": "Hebrew",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://khazanah.republika.co.id/berita/tqs5y0430/harapan-anak-muda-gaza-untuk-2027-merasa-aman-dan-perang-berakhir",
+          "url_mobile": "",
+          "title": "Harapan Anak Muda Gaza untuk 2027 : Merasa Aman dan Perang Berakhir",
+          "seendate": "20261229T010000Z",
+          "socialimage": "https://static.republika.co.id/uploads/images/headline_slide/_261223052704-386.png",
+          "domain": "khazanah.republika.co.id",
+          "language": "Indonesian",
+          "sourcecountry": "Indonesia"
+        },
+        {
+          "url": "https://www.jpost.com:443/defense-and-tech/article-919580",
+          "url_mobile": "",
+          "title": "Israel to invest NIS 150 million in photonic chip manufacturing facility",
+          "seendate": "20261228T150000Z",
+          "socialimage": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/727852",
+          "domain": "jpost.com",
+          "language": "English",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.livehindustan.com/international/why-us-attacked-cuba-after-65-years-havana-coup-once-again-understand-trump-s-full-plan-201798446846738.html",
+          "url_mobile": "https://www.livehindustan.com/international/why-us-attacked-cuba-after-65-years-havana-coup-once-again-understand-trump-s-full-plan-201798446846738.amp.html",
+          "title": "65 साल बाद अमेरिका ने क्यूबा पर क्यों दागीं मिसाइलें ? हवाना में फिर होने जा रहा है तख्तापलट , समझिए ट्रंप का पूरा प्लान",
+          "seendate": "20261228T093000Z",
+          "socialimage": "https://www.livehindustan.com/lh-img/smart/img/2026/12/28/1600x900/Trump_at_Podium_1798448392325_NymR_1798448392511_ZRXg_c38589bb-a20d-4125-ad1d-63172079cfcd_qikr.png",
+          "domain": "livehindustan.com",
+          "language": "Hindi",
+          "sourcecountry": "India"
+        },
+        {
+          "url": "https://www.jpost.com:443/business-and-innovation/banking-and-finance/article-919518",
+          "url_mobile": "",
+          "title": "American investor sees potential in Israel , even after years of war and conflict",
+          "seendate": "20261228T223000Z",
+          "socialimage": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/752725",
+          "domain": "jpost.com",
+          "language": "English",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.typosthes.gr/diethni/453236_anaskopisi-2026-poio-diethnes-gegonos-anedeixan-oi-anagnostes-toy-typosthes-os",
+          "url_mobile": "",
+          "title": "Ανασκόπηση 2026 : Ποιο διεθνές γεγονός ανέδειξαν οι αναγνώστες του TyposThes ως το σημαντικότερο",
+          "seendate": "20261229T080000Z",
+          "socialimage": "",
+          "domain": "typosthes.gr",
+          "language": "Greek",
+          "sourcecountry": "Greece"
+        },
+        {
+          "url": "https://www.saidaonline.com/323143",
+          "url_mobile": "",
+          "title": "ما بعد  اليونيفيل : من يملأ الفراغ جنوباً ؟ ",
+          "seendate": "20261229T064500Z",
+          "socialimage": "",
+          "domain": "saidaonline.com",
+          "language": "Arabic",
+          "sourcecountry": "Lebanon"
+        },
+        {
+          "url": "https://www.dw.com/id/mengapa-universitas-terkemuka-di-iran-mengalami-penurunan-peringkat/a-80295009",
+          "url_mobile": "https://amp.dw.com/id/mengapa-universitas-terkemuka-di-iran-mengalami-penurunan-peringkat/a-80295009",
+          "title": "Kenapa Peringkat Universitas di Iran Kian Merosot ? ",
+          "seendate": "20261228T141500Z",
+          "socialimage": "https://static.dw.com/image/66815108_6.jpg",
+          "domain": "dw.com",
+          "language": "Indonesian",
+          "sourcecountry": "Germany"
+        },
+        {
+          "url": "https://www.news.de/panorama/860301958/das-jahr-2026-in-dpa-eilmeldungen-berlin-news-der-dpa-aktuell-zu-jahreswechsel-medien-und-dpa/1/",
+          "url_mobile": "",
+          "title": "Berlin : Das Jahr 2026 in dpa - Eilmeldungen",
+          "seendate": "20261229T031500Z",
+          "socialimage": "https://media.news.de/resources/thumbs/ed/68/858049829_1200x675/das-berliner-reichstagsgebaeude-spree-aktuelle-nachrichten-u-1742388772.jpg",
+          "domain": "news.de",
+          "language": "German",
+          "sourcecountry": "Germany"
+        },
+        {
+          "url": "https://www.cnbc.com/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+          "url_mobile": "https://www.cnbc.com/amp/2026/12/29/dubai-crypto-iran-war-bitcoin.html",
+          "title": "The Iran war tested crypto . Here how Dubai and bitcoin fared",
+          "seendate": "20261229T011500Z",
+          "socialimage": "https://image.cnbcfm.com/api/v1/image/108578012-1798503224988-gettyimages-2265405488-AFP_A2TE8LU.jpeg?v=1798503406",
+          "domain": "cnbc.com",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "url": "https://www.fj-p.com/440562/%D9%81%D9%8A-%D8%B2%D9%8A%D8%A7%D8%B1%D8%A9-%D9%84%D8%AC%D9%86%D8%A9-%D8%A7%D9%84%D8%B4%D8%A6%D9%88%D9%86-%D8%A7%D9%84%D8%AE%D8%A7%D8%B1%D8%AC%D9%8A%D8%A9-%D8%A8%D8%A7%D9%84%D8%A8%D8%B1%D9%84%D9%85/",
+          "url_mobile": "",
+          "title": "في زيارة لجنة الشئون الخارجية بالبرلمان الأوروبي للقاهرة .. حقوق الإنسان والهجرة وغزة تكشف حدود التقارب بين مصر وأوروبا",
+          "seendate": "20261228T181500Z",
+          "socialimage": "https://www.fj-p.com/wp-content/uploads/2026/12/1000202598-660x330.jpg",
+          "domain": "fj-p.com",
+          "language": "Arabic",
+          "sourcecountry": "Egypt"
+        },
+        {
+          "url": "https://www.163.com/dy/article/LF92HRAJ05315IF2.html",
+          "url_mobile": "https://m.163.com/dy/article/LF92HRAJ05315IF2.html",
+          "title": "美国连打三个国家 ， 世界只回了一句话 ： 谴责",
+          "seendate": "20261228T144500Z",
+          "socialimage": "",
+          "domain": "163.com",
+          "language": "Chinese",
+          "sourcecountry": "China"
+        },
+        {
+          "url": "https://www.jpost.com:443/international/article-919572",
+          "url_mobile": "",
+          "title": "Why Azerbaijan rise could change Middle East geopolitical map",
+          "seendate": "20261228T150000Z",
+          "socialimage": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/710495",
+          "domain": "jpost.com",
+          "language": "English",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.ynet.co.il/news/article/bkpbv0gfxx",
+          "url_mobile": "",
+          "title": "דיווח : חיזבאללה גייס את מומחי הנשק הכימי של אסד והקים כוח צללים בסוריה",
+          "seendate": "20261229T081500Z",
+          "socialimage": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/20/SyAIVrH11mx/SyAIVrH11mx_1_228_3000_1689_0_large.jpg",
+          "domain": "ynet.co.il",
+          "language": "Hebrew",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://bbs.wenxuecity.com/currentevent/4127218.html",
+          "url_mobile": "",
+          "title": "Muse : 32颗炸弹炸古巴 ， 川普到底要什么 ？ - voiceofme发表于 时事述评 - 论坛",
+          "seendate": "20261228T191500Z",
+          "socialimage": "",
+          "domain": "bbs.wenxuecity.com",
+          "language": "Chinese",
+          "sourcecountry": "China"
+        },
+        {
+          "url": "https://www.sbctv.gr/2026/12/%CF%85%CF%80%CE%BF%CE%B8%CE%B1%CE%BB%CE%B1%CF%83%CF%83%CE%B9%CE%BF-%CE%BA%CE%B1%CE%BB%CF%89%CE%B4%CE%B9%CE%BF-2/",
+          "url_mobile": "",
+          "title": "Ο Σταύρος Παπασταύρου χαρακτηρίζει έργο δημοσίου συμφέροντος το καλώδιο EMC",
+          "seendate": "20261228T134500Z",
+          "socialimage": "https://www.sbctv.gr/wp-content/uploads/2026/12/emc.jpg",
+          "domain": "sbctv.gr",
+          "language": "Greek",
+          "sourcecountry": "Greece"
+        },
+        {
+          "url": "https://www.inn.co.il/news/714352",
+          "url_mobile": "",
+          "title": "המלכוד הישראלי של המכוניות הסיניות",
+          "seendate": "20261229T090000Z",
+          "socialimage": "https://2.a7.org/files/pictures/000/1202404.jpg",
+          "domain": "inn.co.il",
+          "language": "Hebrew",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1239987-0/",
+          "url_mobile": "https://www.kipa.co.il/×××©××ª/1239987-0/?amp=1",
+          "title": "דיווח דרמטי : חיזבאללה גייס מומחים לנשק כימי ממשטר אסד",
+          "seendate": "20261229T083000Z",
+          "socialimage": "https://www.kipa.co.il/userFiles/post_u343245_6b2bab1221545_1798023954.jpg",
+          "domain": "kipa.co.il",
+          "language": "Hebrew",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://inosmi.ru/20261229/kuba-281949356.html",
+          "url_mobile": "",
+          "title": "Война Трампа против Кубы еще сильнее подорвет могущество США ( The Independent , Великобритания ) ",
+          "seendate": "20261229T054500Z",
+          "socialimage": "https://cdn.imginosmi.ru/images/sharing/article/281949356.jpg",
+          "domain": "inosmi.ru",
+          "language": "Russian",
+          "sourcecountry": "Russia"
+        },
+        {
+          "url": "https://www.clevelandjewishnews.com/jns/israeli-court-acquits-businessman-on-two-charges-in-affair-linked-to-netanyahu-trial/article_0bb6b13b-5086-5ca7-9993-b881e9328b88.html",
+          "url_mobile": "",
+          "title": "Israeli court acquits businessman on two charges in affair linked to Netanyahu trial",
+          "seendate": "20261228T150000Z",
+          "socialimage": "https://bloximages.chicago2.vip.townnews.com/clevelandjewishnews.com/content/tncms/custom/image/7278b38c-b303-11e5-a1a2-a31281943715.jpg",
+          "domain": "clevelandjewishnews.com",
+          "language": "English",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.sigmalive.com/news/international/1343618/cia-mi6-kai-mit-poies-apeiles-vlepoyn-oi-arkhighi-toys-ghia-to-2027",
+          "url_mobile": "",
+          "title": "CIA , MI6 και ΜΙΤ : Ποιες απειλές βλέπουν οι αρχηγοί τους για το 2027",
+          "seendate": "20261229T080000Z",
+          "socialimage": "https://cdn.sigmalive.com/thumbnails/1377030/conversions/8fb63c0d_c6d3_4fe9_813b_f48d6b49706a-seo.jpg",
+          "domain": "sigmalive.com",
+          "language": "Greek",
+          "sourcecountry": "Cyprus"
+        },
+        {
+          "url": "http://arabic.news.cn/20261228/c317899645c74614897313d2088a1163/c.html",
+          "url_mobile": "",
+          "title": "تقرير سنوي : حصاد 2026 .. مصر تعزز حضورها الإقليمي وشراكاتها الدولية وتواصل مسار التعافي الاقتصادي",
+          "seendate": "20261229T011500Z",
+          "socialimage": "",
+          "domain": "arabic.news.cn",
+          "language": "Arabic",
+          "sourcecountry": "China"
+        },
+        {
+          "url": "https://www.camera.org/article/camera-op-ed-major-media-outlets-ignore-foiled-complex-west-bank-terror-plot/",
+          "url_mobile": "",
+          "title": "CAMERA Op - Ed : Major media outlets ignore foiled  complex  West Bank terror plot",
+          "seendate": "20261228T164500Z",
+          "socialimage": "https://www.camera.org/wp-content/uploads/2026/12/IDF.webp",
+          "domain": "camera.org",
+          "language": "English",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://finance.sina.com.cn/tech/roll/2026-12-29/doc-inkfuexm4769914.shtml",
+          "url_mobile": "",
+          "title": "2026年 ： AI永久改写网络安全格局",
+          "seendate": "20261229T013000Z",
+          "socialimage": "",
+          "domain": "finance.sina.com.cn",
+          "language": "Chinese",
+          "sourcecountry": "China"
+        },
+        {
+          "url": "https://www.haberler.com/guncel/iklim-degisikligi-ve-hurmuz-bogazi-gerilimi-2026-20571299-haberi/",
+          "url_mobile": "https://www.haberler.com/amp/iklim-degisikligi-ve-hurmuz-bogazi-gerilimi-2026-20571299-haberi/",
+          "title": "İklim değişikliği ve Hürmüz Boğazı gerilimi 2026  da küresel tarımı olumsuz etkiledi",
+          "seendate": "20261229T090000Z",
+          "socialimage": "",
+          "domain": "haberler.com",
+          "language": "Turkish",
+          "sourcecountry": "Turkey"
+        },
+        {
+          "url": "https://www.kathimerini.gr/world/564679255/nyt-mystiki-ekthesi-apokalyptei-oti-i-polemiki-aeroporia-ton-ipa-itan-aproetoimasti-gia-ton-polemo-sto-iran/",
+          "url_mobile": "",
+          "title": "NYT : Μυστική έκθεση αποκαλύπτει ότι η Πολεμική Αεροπορία των ΗΠΑ ήταν απροετοίμαστη για τον πόλεμο στο Ιράν",
+          "seendate": "20261228T101500Z",
+          "socialimage": "https://www.kathimerini.gr/wp-content/uploads/2026/12/swm-shutterstock_2700662831-scaled-1-1200x630.jpg",
+          "domain": "kathimerini.gr",
+          "language": "Greek",
+          "sourcecountry": "Greece"
+        },
+        {
+          "url": "https://ria.ru/20261228/itogi-2141406045.html",
+          "url_mobile": "",
+          "title": "Итоги 2026 года",
+          "seendate": "20261228T133000Z",
+          "socialimage": "https://cdnn21.imgria.ru/images/sharing/article/2141406045.jpg",
+          "domain": "ria.ru",
+          "language": "Russian",
+          "sourcecountry": "Russia"
+        }
+      ],
+      "topics": {
+        "cyber": [
+          {
+            "url": "https://www.kikar.co.il/israel-news/phishing-email-impersonates-israel-police",
+            "url_mobile": "",
+            "title": "גל מיילים מתחזים למשטרת ישראל : מערך הסייבר מזהיר הציבור",
+            "seendate": "20261228T203000Z",
+            "socialimage": "https://i.kikar.co.il/2025/11/18/0faaf0b0-c489-11f0-9d8d-59e0a4a82df6__h1080_w1080.jpeg?&quality=80&format=jpeg&aspect_ratio=1200%3A630",
+            "domain": "kikar.co.il",
+            "language": "Hebrew",
+            "sourcecountry": "Israel"
+          },
+          {
+            "url": "https://www.newsru.co.il/israel/28dec2026/cyber506.html",
+            "url_mobile": "https://www.newsru.co.il/israel/28dec2026/cyber506.html/amp/",
+            "title": "Осторожно , мошенники : израильтяне получают поддельные письма от имени полиции",
+            "seendate": "20261228T140000Z",
+            "socialimage": "https://images.newsru.co.il/l/240/8/2400858.jpg?cb=1798462626",
+            "domain": "newsru.co.il",
+            "language": "Russian",
+            "sourcecountry": "Israel"
+          }
+        ],
+        "connectivity": [
+          {
+            "url": "https://developingtelecoms.com/telecom-business/telecom-investment-mergers/21345-bank-of-palestine-takes-28-stake-in-ooredoo-palestine.html",
+            "url_mobile": "",
+            "title": "Bank of Palestine takes 28 % stake in Ooredoo Palestine",
+            "seendate": "20261229T041500Z",
+            "socialimage": "https://developingtelecoms.com/images/stories/Places/Palestine-Ramallah-600.jpg",
+            "domain": "developingtelecoms.com",
+            "language": "English",
+            "sourcecountry": "India"
+          }
+        ],
+        "hacktivism": []
+      }
+    }
+  }
+}
