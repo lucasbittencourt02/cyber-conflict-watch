@@ -1,0 +1,561 @@
+{
+  "project": "Cyber Conflict Watch",
+  "version": "0.3.0",
+  "collected_at": "2026-12-30T09:14:10.634640+00:00",
+  "collection_health": {
+    "state": "healthy",
+    "successful_checks": 4,
+    "total_checks": 4,
+    "checks": {
+      "dshield_top_ports": true,
+      "dshield_top_ips": true,
+      "dshield_top_networks": true,
+      "gdelt_available": true
+    },
+    "gdelt_fresh": true
+  },
+  "methodology_notice": "Observed infrastructure, news reports and network telemetry do not by themselves establish attribution to a state, group or individual.",
+  "sources": {
+    "dshield": {
+      "top_ports": {
+        "status": "ok",
+        "http_status": 200,
+        "data": "443\thttps\tHTTP protocol over TLS SSL\n22\tssh\tSSH Remote Login Protocol\n2222\tssh\talternative ssh (Cowrie)\n80\twww\tWorld Wide Web HTTP\n23\ttelnet\tTelnet\n8080\thttp-alt\tHTTP Alternate (see port 80)\n8000\tirdmi\tiRDMI\n16767\t---\t---\n8443\tpcsync-ssl\tPCSync SSL\n9000\tcslistener\tCSlistener\n"
+      },
+      "top_ips": {
+        "status": "ok",
+        "http_status": 200,
+        "data": "23.94.68.19\t23-94-68-19-host.colocrossing.com.\n79.124.62.230\thosting-by.4cloud.mobi.\n204.76.203.212\thosted-by.pfcloud.io.\n79.124.62.134\thosting-by.4cloud.mobi.\n207.180.192.205\tm11005.contaboserver.net.\n79.124.62.126\thosting-by.4cloud.mobi.\n207.180.192.206\tm11006.contaboserver.net.\n5.189.160.21\tm4321.contaboserver.net.\n204.76.203.233\thosted-by.pfcloud.io.\n"
+      },
+      "top_networks": {
+        "status": "ok",
+        "http_status": 200,
+        "data": "#\n#   DShield.org Recommended Block List \n#    (c) $year DShield.org\n#   some rights reserved. Details http://creativecommons.org/licenses/by-nc-sa/2.5/\n#   use on your own risk. No warranties implied.\n#   primary URL: https://feeds.dshield.org/block.txt\n#     PGP Sign.: https://feeds.dshield.org/block.txt.asc\n#\n#   comments: systems@isc.sans.edu\n#    updated: 2026-12-30T08:45:50.492944\n#   \n#    This list summarizes the top 20 attacking class C (/24) subnets\n#   over the last three days. The number of 'attacks' indicates the \n#   number of targets reporting scans from this subnet.\n#\n#\n#    Columns (tab delimited):\n#\n#    (1) start of netblock  \n#    (2) end of netblock\n#    (3) subnet (/24 for class C)\n#    (4) number of targets scanned\n#    (5) name of Network \n#    (6) Country\n#    (7) contact email address\n#\n#    If a range is assigned to multiple users, the first one is listed. \n#     \n198.235.24.0\t198.235.24.255\t24\t349\tGOOGLE-CLOUD-PLATFORM\tUS\tNone\n66.132.172.0\t66.132.172.255\t24\t347\t-\t-\t-\n66.132.186.0\t66.132.186.255\t24\t347\t-\t-\t-\n156.225.1.0\t156.225.1.255\t24\t347\tOCTL-AS-AP OceanBlue Cloud Technology Limited\tHK\tsam.yang@oceanbluecloud.com\n66.132.195.0\t66.132.195.255\t24\t343\t-\t-\t-\n216.180.246.0\t216.180.246.255\t24\t342\tNTHL\tUS\tabuse@networktransit.net\n205.210.31.0\t205.210.31.255\t24\t341\tGOOGLE-CLOUD-PLATFORM\tUS\tNone\n147.185.132.0\t147.185.132.255\t24\t340\tGOOGLE-CLOUD-PLATFORM\tUS\tNone\n195.184.76.0\t195.184.76.255\t24\t337\tEAJ-GLOBAL\tGB\t>>UNKNOWN<<\n151.243.11.0\t151.243.11.255\t24\t335\tRASANA\tIR\tabuse@rasana.net\n193.47.62.0\t193.47.62.255\t24\t335\tASN-QUADRANET-GLOBAL\tUS\tsupport@quadranet.com\n185.242.226.0\t185.242.226.255\t24\t334\tAS49870-BV\tNL\tabuse@westcall.ru\n85.217.140.0\t85.217.140.255\t24\t333\tNETERRA-AS\tBG\tabuse@neterra.net\n193.163.125.0\t193.163.125.255\t24\t333\tINTERNET-MEASUREMENT\tGB\t>>UNKNOWN<<\n147.185.133.0\t147.185.133.255\t24\t330\tGOOGLE-CLOUD-PLATFORM\tUS\tNone\n45.148.10.0\t45.148.10.255\t24\t326\tPPTECHNOLOGY\tGB\tabuse@vegatele.com\n152.89.168.0\t152.89.168.255\t24\t325\tC1V\tIT\t>>UNKNOWN<<\n195.178.110.0\t195.178.110.255\t24\t323\tDATAFOREST\tDE\tabuse@timeweb.ru\n65.49.1.0\t65.49.1.255\t24\t321\tHURRICANE\tUS\tabuse@he.net\n199.165.159.0\t199.165.159.255\t24\t321\t-\t-\t-\n"
+      }
+    },
+    "gdelt": {
+      "status": "ok",
+      "fresh": true,
+      "http_status": 200,
+      "article_count": 50,
+      "articles": [
+        {
+          "url": "https://www.news1.co.il/Archive/001-D-528426-00.html",
+          "url_mobile": "https://m.news1.co.il/Archive/001-D-528426-00.html",
+          "title": "News1 | חיזבאללה גייס את מומחי הנשק הכימי של משטר אסד",
+          "seendate": "20261229T120000Z",
+          "socialimage": "https://media.news1.co.il/Thumbs/225/NEWSY20da26b5b18e0342bc8e12150d98856c47.jpg",
+          "domain": "news1.co.il",
+          "language": "Hebrew",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.aa.com.tr/tr/gundem/cumhurbaskanligi-iletisim-baskani-duran-turkiye-barisi-onceleyen-kurucu-bir-konumda/4175101",
+          "url_mobile": "",
+          "title": "Cumhurbaşkanlığı İletişim Başkanı Duran : Türkiye barışı önceleyen kurucu bir konumda",
+          "seendate": "20261229T221500Z",
+          "socialimage": "https://web-cdnprod.aa.com.tr/uploads/Contents/2026/12/29/thumbs_b_c_deda21569d88ca840c0ff80a4450e498.jpg",
+          "domain": "aa.com.tr",
+          "language": "Turkish",
+          "sourcecountry": "Turkey"
+        },
+        {
+          "url": "https://www.star.com.tr/guncel/durandan-abye-net-gumruk-birligi-uyarisi-turkiyeye-cin-muamelesi-yapilamaz-haber-2063219/",
+          "url_mobile": "https://m.star.com.tr/amp/guncel/durandan-abye-net-gumruk-birligi-uyarisi-turkiyeye-cin-muamelesi-yapilamaz-haber-2063219/",
+          "title": "Durandan ABye net Gümrük Birliði uyarýsý : Türkiyeye Çin muamelesi yapýlamaz",
+          "seendate": "20261229T213000Z",
+          "socialimage": "https://imgs.stargazete.com/imgsdisk/2026/12/30/durandan-abye-net-gumruk--932_2-41.jpg",
+          "domain": "star.com.tr",
+          "language": "Turkish",
+          "sourcecountry": "Turkey"
+        },
+        {
+          "url": "https://www.haber7.com/guncel/haber/3689047-burhanettin-durandan-avrupaya-gumruk-birligi-resti-karsilik-veririz",
+          "url_mobile": "https://m.haber7.com/amphtml/guncel/haber/3689047-burhanettin-durandan-avrupaya-gumruk-birligi-resti-karsilik-veririz",
+          "title": "Burhanettin Durandan Avrupaya Gümrük Birliği resti : Karşılık veririz ! ",
+          "seendate": "20261229T213000Z",
+          "socialimage": "https://i20.haber7.net/resize/1280x720/haber/haber7/bigmanset/2026/53/burhanettin_durandan_avrupaya_gumruk_birligi_resti_karsilik_veririz_1798578687_4689.jpg",
+          "domain": "haber7.com",
+          "language": "Turkish",
+          "sourcecountry": "Turkey"
+        },
+        {
+          "url": "https://www.haber7.com/guncel/haber/3689047-burhanettin-durandan-avrupaya-rest-karsilik-veririz",
+          "url_mobile": "https://m.haber7.com/amphtml/guncel/haber/3689047-burhanettin-durandan-avrupaya-rest-karsilik-veririz",
+          "title": "Burhanettin Durandan Avrupaya rest : Karşılık veririz ! ",
+          "seendate": "20261229T214500Z",
+          "socialimage": "https://i20.haber7.net/resize/1280x720/haber/haber7/bigmanset/2026/53/burhanettin_durandan_avrupaya_gumruk_birligi_resti_karsilik_veririz_1798578687_4689.jpg",
+          "domain": "haber7.com",
+          "language": "Turkish",
+          "sourcecountry": "Turkey"
+        },
+        {
+          "url": "https://www.haberler.com/guncel/iletisim-baskani-duran-canli-yayinda-sorulari-20573788-haberi/",
+          "url_mobile": "https://www.haberler.com/amp/iletisim-baskani-duran-canli-yayinda-sorulari-20573788-haberi/",
+          "title": "İletişim Başkanı Duran , canlı yayında soruları yanıtladı : ",
+          "seendate": "20261229T211500Z",
+          "socialimage": "",
+          "domain": "haberler.com",
+          "language": "Turkish",
+          "sourcecountry": "Turkey"
+        },
+        {
+          "url": "https://www.aksam.com.tr/guncel/durandan-kuresel-krizlerde-turkiye-vurgusu-barisi-onceleyen-kurucu-bir-konumda/haber-1726342",
+          "url_mobile": "https://m.aksam.com.tr/amp/guncel/durandan-kuresel-krizlerde-turkiye-vurgusu-barisi-onceleyen-kurucu-bir-konumda/haber-1726342",
+          "title": "Durandan küresel krizlerde Türkiye vurgusu : Bar önceleyen kurucu bir konumda",
+          "seendate": "20261229T214500Z",
+          "socialimage": "https://img3.aksam.com.tr/imgsdisk/2026/12/30/t25_durandan-kuresel-krizlerd-941.jpg",
+          "domain": "aksam.com.tr",
+          "language": "Turkish",
+          "sourcecountry": "Turkey"
+        },
+        {
+          "url": "https://www.sabah.com.tr/gundem/2026/12/29/iletisim-baskani-duran-barisi-onceleyen-kurucu-konumdayiz",
+          "url_mobile": "https://m.sabah.com.tr/gundem/2026/12/29/iletisim-baskani-duran-barisi-onceleyen-kurucu-konumdayiz/amp",
+          "title": "İletişim Başkanı Duran : Barışı önceleyen kurucu konumdayız",
+          "seendate": "20261229T213000Z",
+          "socialimage": "https://isbh.tmgrup.com.tr/sbh/2026/12/30/iletisim-baskani-duran-barisi-onceleyen-kurucu-konumdayiz-1798578103554.jpeg",
+          "domain": "sabah.com.tr",
+          "language": "Turkish",
+          "sourcecountry": "Turkey"
+        },
+        {
+          "url": "https://www.turkiyegazetesi.com.tr/gundem/terorsuz-turkiyede-gozler-2027de-iletisim-baskani-durandan-avrupaya-da-dikkat-ceken-m-1839298",
+          "url_mobile": "",
+          "title": "Terörsüz Türkiyede gözler 2027  de ! İletişim Başkanı Durandan Avrupaya da dikkat çeken mesaj",
+          "seendate": "20261229T230000Z",
+          "socialimage": "https://i.turkiyegazetesi.com.tr/images/2026/12/30/terorsuz-turkiyede-gozler-2027de-iletisim-baskani-durandan-avrupaya-da-dikkat-ceken-m-1839298_20261230005249.jpg",
+          "domain": "turkiyegazetesi.com.tr",
+          "language": "Turkish",
+          "sourcecountry": "Turkey"
+        },
+        {
+          "url": "https://www.posta.com.tr/gundem/iletisim-baskani-burhanettin-duran-turkiye-barisi-onceleyen-kurucu-bir-konumda-3082243",
+          "url_mobile": "",
+          "title": "İletişim Başkanı Burhanettin Duran : Türkiye barışı önceleyen kurucu bir konumda",
+          "seendate": "20261229T223000Z",
+          "socialimage": "https://image.posta.com.tr/i/posta/75/0x0/6b34261f5d1e81e97104d335.jpg",
+          "domain": "posta.com.tr",
+          "language": "Turkish",
+          "sourcecountry": "Turkey"
+        },
+        {
+          "url": "https://www.cnnturk.com/turkiye/iletisim-baskani-duran-turkiye-barisi-onceleyen-kurucu-bir-konumda-3516364",
+          "url_mobile": "",
+          "title": "İletişim Başkanı Duran : Türkiye barışı önceleyen kurucu bir konumda - Son Dakika Haberleri Bugün",
+          "seendate": "20261229T220000Z",
+          "socialimage": "",
+          "domain": "cnnturk.com",
+          "language": "Turkish",
+          "sourcecountry": "Turkey"
+        },
+        {
+          "url": "https://www.trthaber.com/haber/gundem/iletisim-baskani-burhanettin-duran-trt-haberde-968338.html",
+          "url_mobile": "",
+          "title": "İletişim Başkanı Burhanettin Duran TRT Haberde",
+          "seendate": "20261229T190000Z",
+          "socialimage": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2512000/iletisim-baskani-burhanettin-duran-trt-haber-2513755.jpg",
+          "domain": "trthaber.com",
+          "language": "Turkish",
+          "sourcecountry": "Turkey"
+        },
+        {
+          "url": "https://www.foxnews.com/politics/asra-nomani-protest-inc-changes-flags-influence-network-cuba-mobilizes-nationwide",
+          "url_mobile": "https://www.foxnews.com/politics/asra-nomani-protest-inc-changes-flags-influence-network-cuba-mobilizes-nationwide.amp",
+          "title": "CodePink , anti - ICE activists join Cuba protests after US strike on Havana",
+          "seendate": "20261229T163000Z",
+          "socialimage": "https://static.foxnews.com/foxnews.com/content/uploads/2026/12/cuba-protest-codepink.jpg",
+          "domain": "foxnews.com",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "url": "https://www.vetogate.com/5801173",
+          "url_mobile": "",
+          "title": "هدنة رمضان .. هل نجرؤ على السلام شهرا ؟ ",
+          "seendate": "20261229T100000Z",
+          "socialimage": "https://www.vetogate.com/Upload/photo/writers/0/6/716.jpg",
+          "domain": "vetogate.com",
+          "language": "Arabic",
+          "sourcecountry": "Egypt"
+        },
+        {
+          "url": "https://www.haber1.com/guncel/iletisim-baskani-duran-canli-yayinda-sorulari-yanitladi/",
+          "url_mobile": "",
+          "title": "İletişim Başkanı Duran , canlı yayında soruları yanıtladı : ",
+          "seendate": "20261230T001500Z",
+          "socialimage": "https://www.haber1.com/wp-content/uploads/2026/12/iletisim-baskani-duran-canli-yayinda-sorulari-yanitladi_65f6c23aca96.jpg",
+          "domain": "haber1.com",
+          "language": "Turkish",
+          "sourcecountry": "Turkey"
+        },
+        {
+          "url": "https://www.milliyet.com.tr/gundem/iletisim-baskani-duran-turkiye-baris-icin-inisiyatiflerin-olusmasina-katki-veriyor-7833609",
+          "url_mobile": "",
+          "title": "İletişim Başkanı Duran : Türkiye , barış için inisiyatiflerin oluşmasına katkı veriyor",
+          "seendate": "20261229T201500Z",
+          "socialimage": "https://image.milimaj.com/i/milliyet/75/0x0/6b34069fc0312ab24ed2762e.jpg",
+          "domain": "milliyet.com.tr",
+          "language": "Turkish",
+          "sourcecountry": "Turkey"
+        },
+        {
+          "url": "https://www.alriyadh.com/2221415",
+          "url_mobile": "",
+          "title": "جريدة الرياض | 12 . 9 مليار ريال مبيعات نقاط البيع في المملكة خلال أسبوع .. والرياض تستحوذ على 36 % ",
+          "seendate": "20261229T144500Z",
+          "socialimage": "http://www.alriyadh.com/media/article/2026/12/29/img/9128487234.jpg",
+          "domain": "alriyadh.com",
+          "language": "Arabic",
+          "sourcecountry": "Saudi Arabia"
+        },
+        {
+          "url": "https://www.raya.ps/news/1231616.html",
+          "url_mobile": "",
+          "title": "هل تستطيع حكومة آيزنكوت العودة للحرب الشاملة في قطاع غزة ؟ ",
+          "seendate": "20261229T223000Z",
+          "socialimage": "https://www.raya.ps/cached_uploads/resize/650/315/2026/07/17/%D9%82%D8%B5%D9%81-%D8%BA%D8%B2%D8%A9-2-1784271028.jpg",
+          "domain": "raya.ps",
+          "language": "Arabic",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://shasha.ps/home/%D8%A7%D9%84%D9%86%D8%A7%D8%A6%D8%A8-%D8%A7%D9%84%D8%B9%D8%A7%D9%85-%D9%88%D8%B1%D8%A6%D9%8A%D8%B3-%D8%A7%D9%84%D9%87%D9%8A%D8%A6%D8%A9-%D8%A7%D9%84%D9%88%D8%B7%D9%86%D9%8A%D8%A9",
+          "url_mobile": "",
+          "title": "النائب العام ورئيس الهيئة الوطنية للأمن السيبراني يبحثان تعزيز التكامل المؤسسي",
+          "seendate": "20261229T134500Z",
+          "socialimage": "https://shasha.ps/storage/2026/12/29/13d51d3e-4f26-4437-9478-68f1fba0a558.jpg",
+          "domain": "shasha.ps",
+          "language": "Arabic",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.kipa.co.il/%D7%97%D7%93%D7%A9%D7%95%D7%AA/1239993-0/",
+          "url_mobile": "https://www.kipa.co.il/×××©××ª/1239993-0/?amp=1",
+          "title": "השירות המטאורולוגי : עדכון חשוב לשעות הקרובות",
+          "seendate": "20261229T123000Z",
+          "socialimage": "https://www.kipa.co.il/userFiles/300562_1014f7e61819e38d83defbaf63553afd.jpg",
+          "domain": "kipa.co.il",
+          "language": "Hebrew",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.newsru.co.il/israel/29dec2026/ganvu505.html",
+          "url_mobile": "https://www.newsru.co.il/israel/29dec2026/ganvu505.html/amp/",
+          "title": "Палестинцы угнали автомобиль с дорогим звуковым и осветительным оборудованием в Рамат - Гане",
+          "seendate": "20261229T101500Z",
+          "socialimage": "https://images.newsru.co.il/l/240/10/2401059.jpg?cb=1798532864",
+          "domain": "newsru.co.il",
+          "language": "Russian",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.radiofarda.com/a/33929928.html",
+          "url_mobile": "https://www.radiofarda.com/amp/33929928.html",
+          "title": "گزارش رسانه‌های اسرائیلی از احتمال عقب‌نشینی مرحله‌ای و مشروط اسرائیل از خاک سوریه",
+          "seendate": "20261229T134500Z",
+          "socialimage": "",
+          "domain": "radiofarda.com",
+          "language": "Persian",
+          "sourcecountry": "Iran"
+        },
+        {
+          "url": "https://www.newser.com/story/402433/wyoming-calls-in-the-guard-over-ai-driven-cyberattacks.html",
+          "url_mobile": "",
+          "title": "Hit by AI - Driven Cyberattacks , Wyoming Declares Emergency",
+          "seendate": "20261229T161500Z",
+          "socialimage": "https://cdn.newser.com/image/1733161-12-20261229094118.jpeg",
+          "domain": "newser.com",
+          "language": "English",
+          "sourcecountry": "United States"
+        },
+        {
+          "url": "http://israelvalley.com/2026/12/29/eric-chicheportiche-israel-de-la-start-up-nation-a-la-puissance-mondiale-de-li-a/",
+          "url_mobile": "",
+          "title": "Eric Chicheportiche . Israël , de la Start - up Nation à la puissance mondiale de lI . A . ? ",
+          "seendate": "20261229T141500Z",
+          "socialimage": "https://israelvalley.com/wp-content/uploads/2026/12/israel-Valley.png",
+          "domain": "israelvalley.com",
+          "language": "French",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001569392",
+          "url_mobile": "",
+          "title": "אחרי מערך הסייבר : גם בנק ישראל נערך לאיום הפוסט - קוונטי",
+          "seendate": "20261229T130000Z",
+          "socialimage": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1778745919/direct/WhatsApp_Image_2025-09-08_at_13.36.08_jylgjm.jpg",
+          "domain": "globes.co.il",
+          "language": "Hebrew",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.aljazeera.net/politics/2026/12/29/%D8%A3%D9%85%D9%8A%D9%86-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A9-%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-%D9%8A%D8%B7%D8%B1%D8%AD-%D9%85%D8%A8%D8%A7%D8%AF%D8%B1%D8%A9-%D9%84%D9%88%D9%82%D9%81",
+          "url_mobile": "",
+          "title": "الأمين العام لجامعة الدول العربية يطرح مبادرة لوقف حروب المنطقة برمضان",
+          "seendate": "20261229T093000Z",
+          "socialimage": "https://www.aljazeera.net/wp-content/uploads/2026/07/65464-1783538155.png",
+          "domain": "aljazeera.net",
+          "language": "Arabic",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.shfanews.net/post/351699",
+          "url_mobile": "",
+          "title": "علوش يؤكد أهمية تعزيز التضامن الدولي مع كوبا في مواجهة العدوان الأمريكي - شبكة فلسطين للأنباء",
+          "seendate": "20261229T141500Z",
+          "socialimage": "https://www.shfanews.net/wp-content/uploads/2026/12/544088708.jpg",
+          "domain": "shfanews.net",
+          "language": "Arabic",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.shfanews.net/post/351729",
+          "url_mobile": "",
+          "title": "عدد المحطات القاعدية لشبكة الجيل الخامس في الصين يتجاوز 5 . 3 مليون محطة - شبكة فلسطين للأنباء",
+          "seendate": "20261229T141500Z",
+          "socialimage": "https://www.shfanews.net/wp-content/uploads/2026/12/2544084068.jpg",
+          "domain": "shfanews.net",
+          "language": "Arabic",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://lounaeestlane.ee/iisrael-loob-miljoni-drooniga-robotarmee/",
+          "url_mobile": "",
+          "title": "Iisrael loob miljoni drooniga robotarmee",
+          "seendate": "20261229T184500Z",
+          "socialimage": "https://lounaeestlane.ee/wp-content/uploads/2026/12/robosodur-copy.jpg",
+          "domain": "lounaeestlane.ee",
+          "language": "Estonian",
+          "sourcecountry": "Estonia"
+        },
+        {
+          "url": "https://www.mako.co.il/pzm-soldiers/Article-e017a6061d0c2a1033.htm",
+          "url_mobile": "",
+          "title": "כוח הצללים שגייס מומחי נשק כימי אחרי נפילת אסד",
+          "seendate": "20261229T091500Z",
+          "socialimage": "https://img.mako.co.il/2026/12/29/MILLISYRIA_autoOrient_l.jpg",
+          "domain": "mako.co.il",
+          "language": "Hebrew",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "http://www.cfi.net.cn/p20261230000586.html",
+          "url_mobile": "",
+          "title": "美古谈判内幕曝光 ！ 古巴官员 ： 他们掐住你的脖子 ， 想要你彻底屈服 - CFi . CN 中财网",
+          "seendate": "20261230T080000Z",
+          "socialimage": "",
+          "domain": "cfi.net.cn",
+          "language": "Chinese",
+          "sourcecountry": "China"
+        },
+        {
+          "url": "https://www.ynet.co.il/news/article/skyqmgzmql",
+          "url_mobile": "",
+          "title": "אחרי דברי היועמ  שית : ההנחיה החדשה במשטרה נגד קריאות  מוות לערבים  ",
+          "seendate": "20261229T120000Z",
+          "socialimage": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/26/ry7000Oo6bml/ry7000Oo6bml_1_85_1601_901_0_large.jpg",
+          "domain": "ynet.co.il",
+          "language": "Hebrew",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.mako.co.il/nexter-news/Article-bab0b7692b2c2a1033.htm",
+          "url_mobile": "",
+          "title": "המייל שנשלח ללקוחות ביטס אוף גולד בעקבות הפריצה ל - AU10TIX",
+          "seendate": "20261229T211500Z",
+          "socialimage": "https://img.mako.co.il/2026/12/29/W_grid_AVTAHA_autoOrient_l.jpg",
+          "domain": "mako.co.il",
+          "language": "Hebrew",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.boursorama.com/actualite-economique/actualites/au-liban-le-hezbollah-bloque-l-aeroport-de-beyrouth-contraint-de-suspendre-des-vols-dee4fdc975b788a6d40ed7003ee0ad5c",
+          "url_mobile": "https://www.boursorama.com/actualite-economique/actualites-amp/au-liban-le-hezbollah-bloque-l-aeroport-de-beyrouth-contraint-de-suspendre-des-vols-dee4fdc975b788a6d40ed7003ee0ad5c",
+          "title": "Au Liban , le Hezbollah bloque laéroport de Beyrouth , contraint de suspendre des vols - 26 / 12 / 2026 à 23 : 14",
+          "seendate": "20261229T181500Z",
+          "socialimage": "",
+          "domain": "boursorama.com",
+          "language": "French",
+          "sourcecountry": "France"
+        },
+        {
+          "url": "https://www.tothemaonline.com/Article/483810/panw-apo-30-kybernoepitheseis-se-exi-mhnes-sthn-kypro-pws-to-ai-allazei-ta-dedomena-%E2%80%93-poy-na-apeythyntheite-gia-bohtheia",
+          "url_mobile": "",
+          "title": "Πάνω από 30 κυβερνοεπιθέσεις σε έξι μήνες στην Κύπρο : Πώς το AI αλλάζει τα δεδομένα – Πού να απευθυνθείτε για βοήθεια",
+          "seendate": "20261229T104500Z",
+          "socialimage": "https://www.tothemaonline.com/img/path/8607624d-0b2c-49fa-968d-e2eb25e06ac3_cyber_attack_system_breach_alert.png",
+          "domain": "tothemaonline.com",
+          "language": "Greek",
+          "sourcecountry": "Cyprus"
+        },
+        {
+          "url": "https://ch10.co.il/news/1123845/",
+          "url_mobile": "",
+          "title": "טרגדיה בגאורגיה : צעירה כבת 20 מאשדוד נהרגה בתאונת טרקטורון בבטומי",
+          "seendate": "20261229T141500Z",
+          "socialimage": "",
+          "domain": "ch10.co.il",
+          "language": "Hebrew",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.timeturk.com/dunya-yeniden-kurulurken-turkiye-toplumlarin-gonullerini-fethederek-dorduncu-kutup-olabilir",
+          "url_mobile": "",
+          "title": "Dünya yeniden kurulurken : Türkiye toplumların gönüllerini fethederek dördüncü kutup olabilir",
+          "seendate": "20261229T204500Z",
+          "socialimage": "https://cdn.timeturk.com/uploads/2026/06/whatsapp-image-2026-06-24-at-15-13-52.webp",
+          "domain": "timeturk.com",
+          "language": "Turkish",
+          "sourcecountry": "Turkey"
+        },
+        {
+          "url": "https://www.jpost.com/israel-news/defense-news/article-919733",
+          "url_mobile": "",
+          "title": "IDF female soldiers breaking glass ceilings across military",
+          "seendate": "20261229T203000Z",
+          "socialimage": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/567288",
+          "domain": "jpost.com",
+          "language": "English",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.jpost.com:443/israel-news/defense-news/article-919733",
+          "url_mobile": "",
+          "title": "IDF female soldiers breaking glass ceilings across military",
+          "seendate": "20261229T190000Z",
+          "socialimage": "https://images.jpost.com/image/upload/f_auto,fl_lossy/q_auto/c_fill,g_faces:center,h_720,w_1280/567288",
+          "domain": "jpost.com",
+          "language": "English",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.shfanews.net/post/351753",
+          "url_mobile": "",
+          "title": "رئيس الوزراء يبحث مع  وزير الاتصالات  وعدد من الوزراء مستجدات التحول الرقمي الحكومي وأولوياته للعام 2027 - شبكة فلسطين للأنباء",
+          "seendate": "20261229T141500Z",
+          "socialimage": "https://www.shfanews.net/wp-content/uploads/2026/12/657408780.jpg",
+          "domain": "shfanews.net",
+          "language": "Arabic",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.ynet.co.il/economy/article/bjmcch11mqg",
+          "url_mobile": "",
+          "title": "בניגוד לעצת הנגיד ובכירים באוצר : אבישר בן חורין החליטה לא להעלות את המע  מ",
+          "seendate": "20261229T171500Z",
+          "socialimage": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/13/SJ6uzQhemg/SJ6uzQhemg_142_50_909_512_0_large.jpg",
+          "domain": "ynet.co.il",
+          "language": "Hebrew",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.ynet.co.il/news/article/hjjggvbfxe",
+          "url_mobile": "",
+          "title": "משרידי משטר אסד , דרך הזיקה לאיראן : התעצמות חיזבאללה ואיום הנשק הכימי",
+          "seendate": "20261230T001500Z",
+          "socialimage": "https://ynet-pic1.yit.co.il/picserver6/crop_images/2026/12/29/HJuhgqWzXe/HJuhgqWzXe_0_0_850_479_0_large.jpg",
+          "domain": "ynet.co.il",
+          "language": "Hebrew",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.shfanews.net/post/351805",
+          "url_mobile": "",
+          "title": "رئيس مجلس الدولة الصيني يدعو إلى جهود مشتركة بين الصين وكمبوديا على طريق التحديث - شبكة فلسطين للأنباء",
+          "seendate": "20261229T184500Z",
+          "socialimage": "https://www.shfanews.net/wp-content/uploads/2026/12/654687480.jpg",
+          "domain": "shfanews.net",
+          "language": "Arabic",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.iefimerida.gr/kosmos/pos-i-hezmpolah-leilatise-ta-oplostasia-toy-asant-syria-kai-stratologise-eidikoys-sta-himika",
+          "url_mobile": "",
+          "title": "Πώς η Χεζμπολάχ λεηλάτησε τα οπλοστάσια του Άσαντ στη Συρία και στρατολόγησε ειδικούς στα χημικά όπλα",
+          "seendate": "20261229T130000Z",
+          "socialimage": "https://www.iefimerida.gr/sites/default/files/styles/big_article_image/public/2025-02/xezbolah-mahites-livanos.jpg?itok=HtwSFgrd",
+          "domain": "iefimerida.gr",
+          "language": "Greek",
+          "sourcecountry": "Greece"
+        },
+        {
+          "url": "https://www.kikar.co.il/israel-news/road-34-crash-yad-mordechai-two-killed",
+          "url_mobile": "",
+          "title": "תאונה קטלנית בכביש 34 : גבר כבן 60 ונער בן 16 נהרגו ליד יד מרדכי",
+          "seendate": "20261230T054500Z",
+          "socialimage": "https://i.kikar.co.il/2026/12/30/86f333e0-0410-11f2-9ab4-81bc5252ebb2__h900_w1600.jpg?&quality=80&format=jpeg&aspect_ratio=1200%3A630",
+          "domain": "kikar.co.il",
+          "language": "Hebrew",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.koreatimes.com/article/11637182",
+          "url_mobile": "https://m.koreatimes.com/article/11637182",
+          "title": "2026년 미국 · 세계 10대 뉴스",
+          "seendate": "20261229T104500Z",
+          "socialimage": "https://wimg.koreatimes.com/news/cms/2026/12/29/news-p.v1.20261228.d0c77c8cf69f499dbcb03605c857303c_R.png",
+          "domain": "koreatimes.com",
+          "language": "Korean",
+          "sourcecountry": "South Korea"
+        },
+        {
+          "url": "https://www.kathimerini.com.cy/gr/oikonomiki/epixeiriseis/pano-apo-30-kybernoepitheseis-stin-kypro-mesa-se-exi-mines",
+          "url_mobile": "",
+          "title": "Πάνω από 30 κυβερνοεπιθέσεις στην Κύπρο μέσα σε έξι μήνες",
+          "seendate": "20261229T104500Z",
+          "socialimage": "https://www.kathimerini.com.cy/assets/modules/wnp/articles/202612/609290/images/b_bhacking-1.jpg",
+          "domain": "kathimerini.com.cy",
+          "language": "Greek",
+          "sourcecountry": "Cyprus"
+        },
+        {
+          "url": "https://www.isra.com/news/283374",
+          "url_mobile": "",
+          "title": "После падения Асада Хезболла пополнила свои ряды бывшими сирийскими военными и специалистами по химоружию",
+          "seendate": "20261229T160000Z",
+          "socialimage": "http://www.isra.com/news/i/300/202612/al3001798541251.jpg",
+          "domain": "isra.com",
+          "language": "Russian",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.wenxuecity.com/blog/202612/72589/20734.html",
+          "url_mobile": "",
+          "title": "八个月前 ： 预测川普打古巴 | www . wenxuecity . com",
+          "seendate": "20261229T174500Z",
+          "socialimage": "",
+          "domain": "wenxuecity.com",
+          "language": "Chinese",
+          "sourcecountry": "China"
+        },
+        {
+          "url": "https://www.euro2day.gr/news/world/article/2386812/oi-okto-anatropes-poy-shmadepsan-tis-diethneis-ago.html",
+          "url_mobile": "https://www.euro2day.gr/amp/news/world/article/2386812/oi-okto-anatropes-poy-shmadepsan-tis-diethneis-ago.html",
+          "title": "Οι οκτώ ανατροπές που σημάδεψαν τις διεθνείς αγορές το 2026",
+          "seendate": "20261230T084500Z",
+          "socialimage": "",
+          "domain": "euro2day.gr",
+          "language": "Greek",
+          "sourcecountry": "Greece"
+        }
+      ],
+      "topics": {
+        "cyber": [
+          {
+            "url": "https://www.newser.com/story/402433/wyoming-calls-in-the-guard-over-ai-driven-cyberattacks.html",
+            "url_mobile": "",
+            "title": "Hit by AI - Driven Cyberattacks , Wyoming Declares Emergency",
+            "seendate": "20261229T161500Z",
+            "socialimage": "https://cdn.newser.com/image/1733161-12-20261229094118.jpeg",
+            "domain": "newser.com",
+            "language": "English",
+            "sourcecountry": "United States"
+          }
+        ],
+        "connectivity": [],
+        "hacktivism": []
+      }
+    }
+  }
+}
