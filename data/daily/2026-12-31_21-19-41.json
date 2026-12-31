@@ -1,0 +1,565 @@
+{
+  "project": "Cyber Conflict Watch",
+  "version": "0.3.0",
+  "collected_at": "2026-12-31T21:19:41.360277+00:00",
+  "collection_health": {
+    "state": "degraded",
+    "successful_checks": 4,
+    "total_checks": 4,
+    "checks": {
+      "dshield_top_ports": true,
+      "dshield_top_ips": true,
+      "dshield_top_networks": true,
+      "gdelt_available": true
+    },
+    "gdelt_fresh": false
+  },
+  "methodology_notice": "Observed infrastructure, news reports and network telemetry do not by themselves establish attribution to a state, group or individual.",
+  "sources": {
+    "dshield": {
+      "top_ports": {
+        "status": "ok",
+        "http_status": 200,
+        "data": "443\thttps\tHTTP protocol over TLS SSL\n22\tssh\tSSH Remote Login Protocol\n2222\tssh\talternative ssh (Cowrie)\n23\ttelnet\tTelnet\n80\twww\tWorld Wide Web HTTP\n8080\thttp-alt\tHTTP Alternate (see port 80)\n6881\tbittorrent\tBit Torrent P2P\n8000\tirdmi\tiRDMI\n16767\t---\t---\n8443\tpcsync-ssl\tPCSync SSL\n"
+      },
+      "top_ips": {
+        "status": "ok",
+        "http_status": 200,
+        "data": "23.94.68.19\t23-94-68-19-host.colocrossing.com.\n79.124.62.230\thosting-by.4cloud.mobi.\n79.124.62.134\thosting-by.4cloud.mobi.\n207.180.192.205\tm11005.contaboserver.net.\n79.124.62.126\thosting-by.4cloud.mobi.\n207.180.192.206\tm11006.contaboserver.net.\n"
+      },
+      "top_networks": {
+        "status": "ok",
+        "http_status": 200,
+        "data": "#\n#   DShield.org Recommended Block List \n#    (c) $year DShield.org\n#   some rights reserved. Details http://creativecommons.org/licenses/by-nc-sa/2.5/\n#   use on your own risk. No warranties implied.\n#   primary URL: https://feeds.dshield.org/block.txt\n#     PGP Sign.: https://feeds.dshield.org/block.txt.asc\n#\n#   comments: systems@isc.sans.edu\n#    updated: 2026-12-31T21:15:50.257902\n#   \n#    This list summarizes the top 20 attacking class C (/24) subnets\n#   over the last three days. The number of 'attacks' indicates the \n#   number of targets reporting scans from this subnet.\n#\n#\n#    Columns (tab delimited):\n#\n#    (1) start of netblock  \n#    (2) end of netblock\n#    (3) subnet (/24 for class C)\n#    (4) number of targets scanned\n#    (5) name of Network \n#    (6) Country\n#    (7) contact email address\n#\n#    If a range is assigned to multiple users, the first one is listed. \n#     \n66.132.159.0\t66.132.159.255\t24\t358\t-\t-\t-\n151.243.11.0\t151.243.11.255\t24\t351\tRASANA\tIR\tabuse@rasana.net\n66.132.186.0\t66.132.186.255\t24\t350\t-\t-\t-\n156.225.1.0\t156.225.1.255\t24\t347\tOCTL-AS-AP OceanBlue Cloud Technology Limited\tHK\tsam.yang@oceanbluecloud.com\n85.217.149.0\t85.217.149.255\t24\t346\tMAYAK\tBG\tripe@mayak.bg\n193.163.125.0\t193.163.125.255\t24\t346\tINTERNET-MEASUREMENT\tGB\t>>UNKNOWN<<\n195.182.16.0\t195.182.16.255\t24\t342\tOT2-AS\tUA\tabuse@omegatelecom.ua\n64.62.197.0\t64.62.197.255\t24\t340\tHURRICANE\tUS\tabuse@he.net\n147.185.133.0\t147.185.133.255\t24\t337\tGOOGLE-CLOUD-PLATFORM\tUS\tNone\n199.165.159.0\t199.165.159.255\t24\t336\t-\t-\t-\n77.239.124.0\t77.239.124.255\t24\t335\t-\t-\t-\n91.196.152.0\t91.196.152.255\t24\t335\tATT-INTERNET4\tUS\tabuse@att.net\n193.47.62.0\t193.47.62.255\t24\t335\tASN-QUADRANET-GLOBAL\tUS\tsupport@quadranet.com\n216.25.90.0\t216.25.90.255\t24\t332\t-\t-\t-\n167.94.145.0\t167.94.145.255\t24\t331\tCENSYS-ARIN-02\tUS\tNone\n195.184.76.0\t195.184.76.255\t24\t331\tEAJ-GLOBAL\tGB\t>>UNKNOWN<<\n161.35.74.0\t161.35.74.255\t24\t329\tDIGITALOCEAN-ASN\tUS\tabuse@digitalocean.com\n100.29.192.0\t100.29.192.255\t24\t328\tAMAZON-AES\tUS\tabuse@amazonaws.com\n45.148.10.0\t45.148.10.255\t24\t327\tPPTECHNOLOGY\tGB\tabuse@vegatele.com\n66.132.172.0\t66.132.172.255\t24\t326\t-\t-\t-\n"
+      }
+    },
+    "gdelt": {
+      "status": "cached",
+      "fresh": false,
+      "http_status": 200,
+      "article_count": 50,
+      "articles": [
+        {
+          "url": "https://www.trthaber.com/haber/dunya/filistin-kadin-isleri-bakanligi-israil-ekim-2023ten-bu-yana-gazzede-12-bin-500den-fazla-kadini-oldurdu-968497.html",
+          "url_mobile": "",
+          "title": "Filistin Kadın İşleri Bakanlığı : İsrail , Ekim 2023  ten bu yana Gazzede 12 bin 500  den fazla kadını öldürdü",
+          "seendate": "20261230T164500Z",
+          "socialimage": "https://trthaberstatic.cdn.wp.trt.com.tr/resimler/2140000/cadir-gazze-aa-2141746.jpg",
+          "domain": "trthaber.com",
+          "language": "Turkish",
+          "sourcecountry": "Turkey"
+        },
+        {
+          "url": "https://www.bursadabugun.com/haber/bakanligin-filistin-raporu-yayimlandi-gazze-de-12-bin-500-den-fazla-kadin-olduruldu-1976280.html",
+          "url_mobile": "https://m.bursadabugun.com/haber/amp-bakanligin-filistin-raporu-yayimlandi-gazze-de-12-bin-500-den-fazla-kadin-olduruldu-1976280.html",
+          "title": "Bakanlığın Filistin raporu yayımlandı : Gazzede 12 bin 500  den fazla kadın öldürüldü",
+          "seendate": "20261230T171500Z",
+          "socialimage": "https://images.bursadabugun.com/haber/2026/12/30/1976280-bakanligin-filistin-raporu-yayimlandi-gazze-de-12-bin-500-den-fazla-kadin-olduruldu-6b352f52a54e1.webp",
+          "domain": "bursadabugun.com",
+          "language": "Turkish",
+          "sourcecountry": "Turkey"
+        },
+        {
+          "url": "https://mansethaber.com/haber/dunya/gazzede-kadinlarin-drami-israil-saldirilarinda-12-bin-500den-fazla-kadin-olduruldu/",
+          "url_mobile": "",
+          "title": "Gazzede kadınların dramı : İsrail saldırılarında 12 bin 500  den fazla kadın öldürüldü",
+          "seendate": "20261230T163000Z",
+          "socialimage": "https://mansethaber.com/medya/41047/16x9/1280.webp?v=2",
+          "domain": "mansethaber.com",
+          "language": "Turkish",
+          "sourcecountry": "Turkey"
+        },
+        {
+          "url": "https://news.israelinfo.co.il/151529",
+          "url_mobile": "",
+          "title": "Iran International : Израиль ликвидировал около ста иранских хакеров и их командующего в Тегеране",
+          "seendate": "20261230T153000Z",
+          "socialimage": "https://news-static.israelinfo.co.il/pictures/news/104/103616.webp",
+          "domain": "news.israelinfo.co.il",
+          "language": "Russian",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001569674",
+          "url_mobile": "",
+          "title": "גם הלקוחות באירוע : השיעור שצריך לזכור במתקפת סייבר",
+          "seendate": "20261230T194500Z",
+          "socialimage": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1798645653/shutterstock_4210844861-_Converted_u0bmot.jpg",
+          "domain": "globes.co.il",
+          "language": "Hebrew",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.walla.co.il/news/military/383968759",
+          "url_mobile": "",
+          "title": "פרשת  נוהל יתוש : שלושה מפקדי גדודים ששירתו בעזה נחקרו באזהרה",
+          "seendate": "20261231T073000Z",
+          "socialimage": "https://image-resizer-walla.walla.cloud/image/2026/12/5/images/1798534347317_walla-media-picture_4000x2667.webp?crop_w=1&crop_y=0&crop_x=0&aspectRatio=16%3A9&quality=75",
+          "domain": "walla.co.il",
+          "language": "Hebrew",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://jo24.net/article/587697",
+          "url_mobile": "",
+          "title": "جو 24 : تعليمات تحدد مهام وصلاحيات دائرة الشؤون الفلسطينية وتلغي تعليمات 1988",
+          "seendate": "20261230T153000Z",
+          "socialimage": "https://media.jo24.net/af53a002-2e15-45ab-b216-37b0e7bbed69.webp?v=1798636718940",
+          "domain": "jo24.net",
+          "language": "Arabic",
+          "sourcecountry": "Jordan"
+        },
+        {
+          "url": "https://www.163.com/dy/article/LFFUJ7MP051492T3.html",
+          "url_mobile": "https://m.163.com/dy/article/LFFUJ7MP051492T3.html",
+          "title": "内塔尼亚胡未搬出以色列总理65平方米临时官邸 ， 新总理准备从酒店搬进安保人员住所",
+          "seendate": "20261231T064500Z",
+          "socialimage": "",
+          "domain": "163.com",
+          "language": "Chinese",
+          "sourcecountry": "China"
+        },
+        {
+          "url": "https://arabic.euronews.com/2026/12/30/zelenskyy-eizenkot-ukraine-israel-davos-defense-cooperation-reconstruction",
+          "url_mobile": "",
+          "title": "زيلينسكي وآيزنكوت على موعد مع لقاء مرتقب .. أوكرانيا تعرض خبرتها في إسقاط المسيّرات الإيرانية",
+          "seendate": "20261230T160000Z",
+          "socialimage": "https://images.euronews.com/articles/stories/10/05/30/74/1200x675_cmsv2_e5b0ef92-2bf6-5dcc-aefe-521c28708d2b-10053074.jpg",
+          "domain": "arabic.euronews.com",
+          "language": "Arabic",
+          "sourcecountry": "United States"
+        },
+        {
+          "url": "https://news.gooya.com/2026/12/post-116426.php",
+          "url_mobile": "",
+          "title": "جزئیات ضربه سنگین اسرائیل به شبکه سایبری سپاه ؛ حدود ۱۰۰ کشته",
+          "seendate": "20261230T164500Z",
+          "socialimage": "https://news.gooya.com/2026/12/30/mpm.jpg",
+          "domain": "news.gooya.com",
+          "language": "Persian",
+          "sourcecountry": "Iran"
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001569584",
+          "url_mobile": "",
+          "title": "תחזיות הבנקים : האם הסתיימו הורדות הריבית ואילו מניות יבלטו ? ",
+          "seendate": "20261230T163000Z",
+          "socialimage": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1798638461/%D7%AA%D7%97%D7%96%D7%99%D7%95%D7%AA-%D7%91%D7%A0%D7%A7%D7%99%D7%9D-%D7%99%D7%A9%D7%A8%D7%90%D7%9C%D7%99%D7%9D-2027-800_pzmcjn.png",
+          "domain": "globes.co.il",
+          "language": "Hebrew",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001569708",
+          "url_mobile": "",
+          "title": "התיק שקרס והמינוף : כך פספס שאול אלוביץ  מיליארדים בבזק ובאנלייט",
+          "seendate": "20261231T070000Z",
+          "socialimage": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1623832448/direct/EIZ_0331_e4w8iw.jpg",
+          "domain": "globes.co.il",
+          "language": "Hebrew",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.inn.co.il/news/714581",
+          "url_mobile": "",
+          "title": "כשהאשראי מושבת : מדוע כדאי להחזיק מזומן ? ",
+          "seendate": "20261230T171500Z",
+          "socialimage": "https://2.a7.org/files/pictures/000/1080639.jpg",
+          "domain": "inn.co.il",
+          "language": "Hebrew",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.ntdtv.com/b5/2026/12/30/a104163691.html",
+          "url_mobile": "https://www.ntdtv.com/b5/2026/12/30/a104163691.html/amp",
+          "title": " 【 新聞第一線 】 川普宣戰 ！ 西半球去共產化 盧比奧每小時密談 | 古巴 | 海湖莊園 | 美中貿易",
+          "seendate": "20261230T141500Z",
+          "socialimage": "https://i.ntdtv.com/assets/uploads/2026/12/id104163693-12302-1-1920-3-1200x630.jpg",
+          "domain": "ntdtv.com",
+          "language": "Chinese",
+          "sourcecountry": "China"
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001569667",
+          "url_mobile": "",
+          "title": "האירוע שהשבית אלפי עסקים ועשוי להיות רק הפרומו ל ־ 2027",
+          "seendate": "20261230T163000Z",
+          "socialimage": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1798644383/800_grgygb.jpg",
+          "domain": "globes.co.il",
+          "language": "Hebrew",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.globes.co.il/news/article.aspx?did=1001569719",
+          "url_mobile": "",
+          "title": "חמישה דברים שכדאי לדעת לקראת פתיחת המסחר בבורסה",
+          "seendate": "20261231T070000Z",
+          "socialimage": "https://res.cloudinary.com/globes/image/upload/t_800X392/v1677662936/COT_Pic/5-%D7%93%D7%91%D7%A8%D7%99%D7%9D.jpg5_nep3u6.jpg",
+          "domain": "globes.co.il",
+          "language": "Hebrew",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.thisdaylive.com/2026/12/31/2027-just-a-flip-of-the-calendar/",
+          "url_mobile": "",
+          "title": "2027 : JUST A FLIP OF THE CALENDAR ? – THISDAYLIVE",
+          "seendate": "20261231T030000Z",
+          "socialimage": "",
+          "domain": "thisdaylive.com",
+          "language": "English",
+          "sourcecountry": "Nigeria"
+        },
+        {
+          "url": "https://www.mako.co.il/health-news/Article-84070b565d5c2a1033.htm",
+          "url_mobile": "",
+          "title": "הצעיר שבהם בן 23 בלבד : הנתון המזעזע של זק  א",
+          "seendate": "20261230T110000Z",
+          "socialimage": "https://img.mako.co.il/2026/12/30/AutoCms_C900F78F2_autoOrient_og.jpg",
+          "domain": "mako.co.il",
+          "language": "Hebrew",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.stcatharinesstandard.ca/life/niagara-region/william-thomas-humour-column-canada-spy-agency/article_df4d8dd8-5a1f-5067-b344-045c70c15dca.html",
+          "url_mobile": "",
+          "title": "Canada new spy agency keep an eye on the neighbours",
+          "seendate": "20261231T063000Z",
+          "socialimage": "https://bloximages.chicago2.vip.townnews.com/stcatharinesstandard.ca/content/tncms/assets/v3/editorial/6/af/6af7985c-a7da-5c92-833e-24137780c664/6b2beb380f554.image.jpg?crop=913%2C479%2C6%2C74",
+          "domain": "stcatharinesstandard.ca",
+          "language": "English",
+          "sourcecountry": "Canada"
+        },
+        {
+          "url": "https://original.ifeng.com/c/8zHHHjA5yiR",
+          "url_mobile": "",
+          "title": "美古秘密谈判内幕曝光 ： 美国要求古巴交出关键国有产业控制权",
+          "seendate": "20261230T093000Z",
+          "socialimage": "https://x0.ifengimg.com/ucms/2026_01/217A1C6607652D76AA90679424343C1FC9206521_size55_w768_h432.jpg",
+          "domain": "original.ifeng.com",
+          "language": "Chinese",
+          "sourcecountry": "China"
+        },
+        {
+          "url": "https://www.niagarafallsreview.ca/life/niagara-region/william-thomas-humour-column-canada-spy-agency/article_94592194-9ba8-5232-983a-ed3bb9fa0a9f.html",
+          "url_mobile": "",
+          "title": "Canada new spy agency keep an eye on the neighbours",
+          "seendate": "20261231T064500Z",
+          "socialimage": "https://bloximages.chicago2.vip.townnews.com/niagarafallsreview.ca/content/tncms/assets/v3/editorial/b/07/b07f6b69-2eca-599a-acda-2b92252d6319/6b2beb3810084.image.jpg?crop=913%2C479%2C6%2C74",
+          "domain": "niagarafallsreview.ca",
+          "language": "English",
+          "sourcecountry": "Canada"
+        },
+        {
+          "url": "https://www.kikar.co.il/news/police-ayalon-barbed-wire-ai-protests",
+          "url_mobile": "",
+          "title": "משטרת ישראל פורסת גדרות תיל באיילון לקראת הפגנות מוצאי שבת",
+          "seendate": "20261230T200000Z",
+          "socialimage": "https://i.kikar.co.il/2026/12/28/0b0467a0-02de-11f2-9ab4-81bc5252ebb2__h4920_w7380.jpg?&quality=80&format=jpeg&aspect_ratio=1200%3A630",
+          "domain": "kikar.co.il",
+          "language": "Hebrew",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://jo24.net/article/587716",
+          "url_mobile": "",
+          "title": "جو 24 : الولايات المتحدة تستعد لتصعيد مع إيران .. والجيش الإسرائيلي : تهديد السلاح الكيميائي غير وشيك",
+          "seendate": "20261230T231500Z",
+          "socialimage": "https://media.jo24.net/1d0ef612-a8e7-4081-ba85-88e2ad767ce9.jpg?v=1798659743871",
+          "domain": "jo24.net",
+          "language": "Arabic",
+          "sourcecountry": "Jordan"
+        },
+        {
+          "url": "https://www.zaobao.com.sg/finance/singapore/story20261231-10168565",
+          "url_mobile": "",
+          "title": "2026年财经五大事件盘点 ： AI 、 能源与海指",
+          "seendate": "20261230T223000Z",
+          "socialimage": "https://cassette.sphdigital.com.sg/image/zaobao/c0b88faf45bfda41a9ceb4f620687d0d372e02f07e2cc0e99026353f00c423fd",
+          "domain": "zaobao.com.sg",
+          "language": "Chinese",
+          "sourcecountry": "Singapore"
+        },
+        {
+          "url": "https://www.danas.rs/svet/grcki-premijer-zabranio-clanovima-vlade-da-svedoce-na-sudjenju-zbog-spijunskog-softvera/",
+          "url_mobile": "",
+          "title": "Grčki premijer zabranio članovima vlade da svedoče na suđenju zbog špijunskog softvera",
+          "seendate": "20261230T204500Z",
+          "socialimage": "https://www.danas.rs/wp-content/uploads/2023/08/0202foto-EPA-EFE-YIANNIS-KOURTOGLOU-POOL-e1698063803301.jpg",
+          "domain": "danas.rs",
+          "language": "Serbian",
+          "sourcecountry": "Serbia"
+        },
+        {
+          "url": "https://www.haber7.com/yazarlar/rahim-er/3689366-gecenin-yangini",
+          "url_mobile": "",
+          "title": "Gecenin yangını",
+          "seendate": "20261231T071500Z",
+          "socialimage": "https://i12.haber7.net/haber7/columnists/bw/554.png",
+          "domain": "haber7.com",
+          "language": "Turkish",
+          "sourcecountry": "Turkey"
+        },
+        {
+          "url": "https://www.tribune.gr/politics/news/article/963246/sfragida-tramp-ston-axona-elladas-kyproy-israil-kai-aigyptoy-epanekkinisi-toy-3-1-i-ellada-pyli-tis-eyropis-ston-diadromo-imec-ti-fernei-i-ypografi-tramp-sto-eastern-mediterranean-gateway-act.html",
+          "url_mobile": "",
+          "title": "Σφραγίδα Τραμπ στον άξονα Ελλάδας , Κύπρου , Ισραήλ και Αιγύπτου : Επανεκκίνηση του « 3+1 » - Η Ελλάδα πύλη της Ευρώπης στον διάδρομο IMEC - Τι φέρνει η υπογραφή Τραμπ στο « Eastern Mediterranean Gateway Act » ",
+          "seendate": "20261230T180000Z",
+          "socialimage": "https://www.tribune.gr/wp-content/uploads/2015/07/east_med.jpg",
+          "domain": "tribune.gr",
+          "language": "Greek",
+          "sourcecountry": "Greece"
+        },
+        {
+          "url": "https://baijiahao.baidu.com/s?id=1885989064375819472",
+          "url_mobile": "",
+          "title": "新华社出图｜在这里 ， 看见 2026",
+          "seendate": "20261230T120000Z",
+          "socialimage": "",
+          "domain": "baijiahao.baidu.com",
+          "language": "Chinese",
+          "sourcecountry": "China"
+        },
+        {
+          "url": "https://baijiahao.baidu.com/s?id=1885989848567026547",
+          "url_mobile": "",
+          "title": "新华社出图丨在这里 ， 看见 2026",
+          "seendate": "20261230T124500Z",
+          "socialimage": "",
+          "domain": "baijiahao.baidu.com",
+          "language": "Chinese",
+          "sourcecountry": "China"
+        },
+        {
+          "url": "https://www.mtv.com.lb/news/1773170",
+          "url_mobile": "",
+          "title": "  حزب الله  سيصعّد لاحقًا بعنوان معيشي",
+          "seendate": "20261231T060000Z",
+          "socialimage": "https://imagescdn.mtvlebanon.net/articles/126701268468.jpeg?&quality=85",
+          "domain": "mtv.com.lb",
+          "language": "Arabic",
+          "sourcecountry": "Lebanon"
+        },
+        {
+          "url": "https://www.sigmalive.com/news/politics/1343858/o-tramp-ipeghrapse-ton-nomo-ghia-tin-anatoliki-mesogheio-ti-simainei-ghia-kypro",
+          "url_mobile": "",
+          "title": "Ο Τραμπ υπέγραψε τον νόμο για την Ανατολική Μεσόγειο - Τι σημαίνει για Κύπρο",
+          "seendate": "20261230T170000Z",
+          "socialimage": "https://cdn.sigmalive.com/thumbnails/1377290/conversions/maketa_trump_ypografi-seo.jpg",
+          "domain": "sigmalive.com",
+          "language": "Greek",
+          "sourcecountry": "Cyprus"
+        },
+        {
+          "url": "https://www.tanea.gr/2026/12/30/politics/o-tramp-ypegrapse-to-nomosxedio-gia-tin-anatoliki-mesogeio-i-simasia-gia-ellada-kai-kypro/",
+          "url_mobile": "",
+          "title": "Ο Τραμπ υπέγραψε το νομοσχέδιο για την Ανατολική Μεσόγειο - Η σημασία για Ελλάδα και Κύπρο",
+          "seendate": "20261230T164500Z",
+          "socialimage": "https://www.tanea.gr/app/uploads/2026/12/2025-01-25T003132Z_1187468296_RC2NGCA23AGQ_RTRMADP_5_USA-TRUMP-RETURN-TO-OFFICE-FTC-1-1200x630.jpg",
+          "domain": "tanea.gr",
+          "language": "Greek",
+          "sourcecountry": "Greece"
+        },
+        {
+          "url": "https://www.athensvoice.gr/epikairotita/diethni/1006670/nea-selida-stis-sheseis-ipa-elladas-kai-kuprou-o-trab-upegrapse-to-eastern-mediterranean-gateway-act/",
+          "url_mobile": "https://www.athensvoice.gr/epikairotita/diethni/1006670/nea-selida-stis-sheseis-ipa-elladas-kai-kuprou-o-trab-upegrapse-to-eastern-mediterranean-gateway-act/amp/",
+          "title": "Νέα σελίδα στις σχέσεις ΗΠΑ - Ελλάδας - Κύπρου : Ο Τραμπ υπέγραψε το Eastern Mediterranean Gateway Act",
+          "seendate": "20261230T164500Z",
+          "socialimage": "https://www.athensvoice.gr/images/Watermark_Default/1/jpg/files/2026-12-30/nea-selida-stis-sheseis-ipa-elladas-kai-kuprou-o-trab-upegrapse-to-eastern-mediterranean-gateway-act.jpg",
+          "domain": "athensvoice.gr",
+          "language": "Greek",
+          "sourcecountry": "Greece"
+        },
+        {
+          "url": "https://www.euro2day.gr/news/politics/article/2387053/hpa-neos-strathgikos-rolos-gia-ellada-kai-kypro-st.html",
+          "url_mobile": "https://www.euro2day.gr/amp/news/politics/article/2387053/hpa-neos-strathgikos-rolos-gia-ellada-kai-kypro-st.html",
+          "title": "ΗΠΑ : Νέος στρατηγικός ρόλος για Ελλάδα και Κύπρο στην Αν . Μεσόγειο",
+          "seendate": "20261230T170000Z",
+          "socialimage": "",
+          "domain": "euro2day.gr",
+          "language": "Greek",
+          "sourcecountry": "Greece"
+        },
+        {
+          "url": "https://www.inewsgr.com/500/o-trab-ypegrapse-ton-nomo-gia-tin-anatoliki-mesogeio--ti-simainei-gia-tin-ellada-kai-tin-kypro.htm",
+          "url_mobile": "https://www.inewsgr.com/500/o-trab-ypegrapse-ton-nomo-gia-tin-anatoliki-mesogeio--ti-simainei-gia-tin-ellada-kai-tin-kypro.htm.amp",
+          "title": "Ο Τραμπ υπέγραψε τον νόμο για την Ανατολική Μεσόγειο – Τι σημαίνει για την Ελλάδα και την Κύπρο",
+          "seendate": "20261230T170000Z",
+          "socialimage": "https://images32.inewsgr.com/6119/61196288/1.jpg",
+          "domain": "inewsgr.com",
+          "language": "Greek",
+          "sourcecountry": "Greece"
+        },
+        {
+          "url": "https://www.inewsgr.com/27/o-trab-ypegrapse-to-nomoschedio-gia-tin-anatoliki-mesogeio--i-simasia-gia-ellada-kai-kypro.htm",
+          "url_mobile": "https://www.inewsgr.com/27/o-trab-ypegrapse-to-nomoschedio-gia-tin-anatoliki-mesogeio--i-simasia-gia-ellada-kai-kypro.htm.amp",
+          "title": "Ο Τραμπ υπέγραψε το νομοσχέδιο για την Ανατολική Μεσόγειο – Η σημασία για Ελλάδα και Κύπρο",
+          "seendate": "20261230T164500Z",
+          "socialimage": "",
+          "domain": "inewsgr.com",
+          "language": "Greek",
+          "sourcecountry": "Greece"
+        },
+        {
+          "url": "https://www.inewsgr.com/374/o-trab-ypegrapse-ton-nomo-gia-tin-an-mesogeio-stratigikos-o-rolos-elladas-kai-kyprou.htm",
+          "url_mobile": "https://www.inewsgr.com/374/o-trab-ypegrapse-ton-nomo-gia-tin-an-mesogeio-stratigikos-o-rolos-elladas-kai-kyprou.htm.amp",
+          "title": "Ο Τραμπ υπέγραψε τον νόμο για την Αν . Μεσόγειο : Στρατηγικός ο ρόλος Ελλάδας και Κύπρου",
+          "seendate": "20261230T220000Z",
+          "socialimage": "https://images32.inewsgr.com/6119/61198030/1.jpg",
+          "domain": "inewsgr.com",
+          "language": "Greek",
+          "sourcecountry": "Greece"
+        },
+        {
+          "url": "https://www.topontiki.gr/2026/12/30/o-trab-ipegrapse-ton-nomo-gia-tin-anatoliki-mesogio-o-diadromos-indias-ke-evropis-ke-o-rolos-tis-elladas/",
+          "url_mobile": "",
+          "title": "Ο Τραμπ υπέγραψε τον νόμο για την Ανατολική Μεσόγειο : Ο διάδρομος Ινδίας και Ευρώπης και ο ρόλος της Ελλάδας",
+          "seendate": "20261230T164500Z",
+          "socialimage": "https://www.topontiki.gr/wp-content/uploads/2026/11/trump-998-new-1.jpg",
+          "domain": "topontiki.gr",
+          "language": "Greek",
+          "sourcecountry": "Greece"
+        },
+        {
+          "url": "https://www.voria.gr/article/o-tramp-ypegrapse-ton-nomo-gia-tin-anatoliki-mesogeio-ti-simainei-gia-ellada-kai-kypro",
+          "url_mobile": "",
+          "title": "Ο Τραμπ υπέγραψε τον νόμο για την Ανατολική Μεσόγειο - Τι σημαίνει για Ελλάδα και Κύπρο",
+          "seendate": "20261230T173000Z",
+          "socialimage": "https://assets.voria.gr/cdn/ff/XRKRpBA9w_u3gxyZeu-H7yptCcEmz7CaRI2OvtFvgKs/1798647943/public/2026-12/tramp_1.jpg",
+          "domain": "voria.gr",
+          "language": "Greek",
+          "sourcecountry": "Greece"
+        },
+        {
+          "url": "https://www.aaj.tv/news/30532727/ai-fuels-surge-in-cyberattacks-major-threats-expected-by-2027",
+          "url_mobile": "",
+          "title": "اے آئی سے سائبر حملوں میں تیزی ، 2027 میں بڑے خطرات کا خدشہ - Technology",
+          "seendate": "20261231T070000Z",
+          "socialimage": "",
+          "domain": "aaj.tv",
+          "language": "Urdu",
+          "sourcecountry": "Pakistan"
+        },
+        {
+          "url": "https://www.gundemkibris.com/trump-dogu-akdeniz-ile-ilgili-tartismali-yasayi-onayladi",
+          "url_mobile": "",
+          "title": "Trump , Doğu Akdeniz ile ilgili tartışmalı yasayı onayladı",
+          "seendate": "20261230T214500Z",
+          "socialimage": "https://gundemkibriscom.teimg.com/crop/1280x720/gundemkibris-com/uploads/2026/04/trump-reuters-2444577.jpg",
+          "domain": "gundemkibris.com",
+          "language": "Turkish",
+          "sourcecountry": "Cyprus"
+        },
+        {
+          "url": "https://newpost.gr/eidiseis/o-tramp-ypegrapse-ton-nomo-gia-tin-anatoliki-mesogeio-ellada-kai-kypros-sto-epikentro-ektos-i-toyrkia/",
+          "url_mobile": "",
+          "title": "Ο Τραμπ υπέγραψε τον νόμο για την Ανατολική Μεσόγειο – Ελλάδα και Κύπρος στο επίκεντρο , εκτός η Τουρκία",
+          "seendate": "20261230T174500Z",
+          "socialimage": "https://newpost.gr/wp-content/uploads/2026/12/tramp-ipografi-1200x630.jpg",
+          "domain": "newpost.gr",
+          "language": "Greek",
+          "sourcecountry": "Greece"
+        },
+        {
+          "url": "https://www.nzherald.co.nz/world/world-bids-farewell-to-year-of-war-ai-fears-and-climate-devastation/ZJKV45XIRBFDLPLGKMNPGVZCEY/",
+          "url_mobile": "",
+          "title": "World bids farewell to year of war , AI fears and climate devastation",
+          "seendate": "20261231T000000Z",
+          "socialimage": "https://www.nzherald.co.nz/resizer/v2/OZOEP3XEMBBTFLGREV3VPDMKYY.jpg?auth=bdafd41fbe62965b883cd09dd8757685248b0b283ef8d21d57413c24ebf8ecf5&quality=70&focal=1026%2C617&smart=false",
+          "domain": "nzherald.co.nz",
+          "language": "English",
+          "sourcecountry": "New Zealand"
+        },
+        {
+          "url": "https://www.newsru.co.il/finance/31dec2026/eco_2026_301.html",
+          "url_mobile": "https://www.newsru.co.il/finance/31dec2026/eco_2026_301.html/amp/",
+          "title": "Самые важные события в экономике Израиля в 2026 году",
+          "seendate": "20261231T064500Z",
+          "socialimage": "https://images.newsru.co.il/l/240/15/2401583.jpg?cb=1798693832",
+          "domain": "newsru.co.il",
+          "language": "Russian",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://gr.euronews.com/2026/12/30/ntonalnt-tramp-ypegrapse-ton-nomo-gia-thn-anatolikh-mesogeio",
+          "url_mobile": "",
+          "title": "Ντόναλντ Τραμπ : Υπέγραψε τον νόμο για την Ανατολική Μεσόγειο",
+          "seendate": "20261230T204500Z",
+          "socialimage": "https://images.euronews.com/articles/stories/10/05/32/54/1200x675_cmsv2_3b700955-847b-5d53-9b60-a4344bb0dae0-10053254.jpg",
+          "domain": "gr.euronews.com",
+          "language": "Greek",
+          "sourcecountry": "United States"
+        },
+        {
+          "url": "https://www.thetoc.gr/diethni/article/o-tramp-upegrapse-ton-nomo-gia-tin-anatoliki-mesogeio-stratigikos-o-rolos-elladas-kuprou-ston-diadromo-indias-kai-europis/",
+          "url_mobile": "https://www.thetoc.gr/diethni/article/o-tramp-upegrapse-ton-nomo-gia-tin-anatoliki-mesogeio-stratigikos-o-rolos-elladas-kuprou-ston-diadromo-indias-kai-europis/?amp=true",
+          "title": "Ο Τραμπ υπέγραψε τον νόμο για την Ανατ . Μεσόγειο : Στρατηγικός ο ρόλος ... ",
+          "seendate": "20261230T170000Z",
+          "socialimage": "https://www.thetoc.gr/Content/ImagesDatabase/fbc/1200x630/crop/both/68/687b8eef12e2472ab22069c41532077e.jpg",
+          "domain": "thetoc.gr",
+          "language": "Greek",
+          "sourcecountry": "Greece"
+        },
+        {
+          "url": "https://ch10.co.il/news/1124219/",
+          "url_mobile": "",
+          "title": "בחזור מההילולה השנתית : ר  עוזי נעים ובנו יונתן ז  ל נהרגו בתאונה קטלנית בעוטף עזה",
+          "seendate": "20261230T134500Z",
+          "socialimage": "https://ch10.co.il/wp-content/uploads/FotoJet-2026-12-30T150253.735.jpg",
+          "domain": "ch10.co.il",
+          "language": "Hebrew",
+          "sourcecountry": "Israel"
+        },
+        {
+          "url": "https://www.hurriyet.com.tr/dunya/micotakisten-telekulak-skandalina-turkiye-bahanesi-cokus-burada-sona-ermeli-43432161",
+          "url_mobile": "",
+          "title": "Miçotakisten telekulak skandalına Türkiye bahanesi :  küş burada sona ermeli  ",
+          "seendate": "20261230T134500Z",
+          "socialimage": "https://image.hurimg.com/i/hurriyet/90/0x0/6b34fde91a1a7b3dbfd58025.jpg",
+          "domain": "hurriyet.com.tr",
+          "language": "Turkish",
+          "sourcecountry": "Turkey"
+        },
+        {
+          "url": "https://www.lalibre.be/dernieres-depeches/2026/12/31/le-monde-tourne-la-page-dune-annee-2026-marquee-par-la-guerre-les-ravages-climatiques-et-les-craintes-liees-a-lia-CVX4OKZ3RJHDTPM4G56AZX665Y/",
+          "url_mobile": "",
+          "title": "Le monde tourne la page dune année 2026 marquée par la guerre , les ravages climatiques et les craintes liées à lIA",
+          "seendate": "20261231T053000Z",
+          "socialimage": "https://www.lalibre.be/resizer/v2/ODKLKJBY5JHBZGGEX5JO7VIOG4.png?auth=99992c0249edfd0f59ed7caae24c0f483574cfcaa1b362acfcac9717c690a301&quality=85&smart=true",
+          "domain": "lalibre.be",
+          "language": "French",
+          "sourcecountry": "Belgium"
+        },
+        {
+          "url": "https://www.shfanews.net/post/352033",
+          "url_mobile": "",
+          "title": "Oxtak تعلن عن ساعتها الجديدة التي تسهّل التواصل مع الذكاء الاصطناعي - شبكة فلسطين للأنباء",
+          "seendate": "20261230T133000Z",
+          "socialimage": "https://www.shfanews.net/wp-content/uploads/2026/12/35035410.jpg",
+          "domain": "shfanews.net",
+          "language": "Arabic",
+          "sourcecountry": "Israel"
+        }
+      ],
+      "topics": {
+        "cyber": [
+          {
+            "url": "https://www.aaj.tv/news/30532727/ai-fuels-surge-in-cyberattacks-major-threats-expected-by-2027",
+            "url_mobile": "",
+            "title": "اے آئی سے سائبر حملوں میں تیزی ، 2027 میں بڑے خطرات کا خدشہ - Technology",
+            "seendate": "20261231T070000Z",
+            "socialimage": "",
+            "domain": "aaj.tv",
+            "language": "Urdu",
+            "sourcecountry": "Pakistan"
+          }
+        ],
+        "connectivity": [],
+        "hacktivism": []
+      },
+      "cached_from": "2026-12-31_09-17-28.json",
+      "cached_collected_at": "2026-12-31T09:17:28.818861+00:00",
+      "cache_age_hours": 12.04,
+      "cache_reason": "scheduled reuse; fresh GDELT collection is limited to once daily"
+    }
+  }
+}
